@@ -17,13 +17,34 @@ jobs:
         run: |
           set -eo pipefail
           TOKEN=$(curl -sf -u "$BNET_ID:$BNET_SECRET" -d grant_type=client_credentials https://oauth.battle.net/token | jq -r .access_token)
+          S="https://eu.api.blizzard.com/data/wow"
           mkdir -p data
+
+          # Données de la guilde
           for p in "" roster achievements activity; do
             name=${p:-guilde}
             curl -sf -H "Authorization: Bearer $TOKEN" \
-              "https://eu.api.blizzard.com/data/wow/guild/le-havre-des-cimes${p:+/$p}?namespace=profile-forever-eu&locale=fr_FR" \
+              "$S/guild/le-havre-des-cimes${p:+/$p}?namespace=profile-forever-eu&locale=fr_FR" \
               | jq . > "data/$name.json"
           done
+
+          # Noms des classes et races (si l'API Forever les fournit)
+          curl -sf -H "Authorization: Bearer $TOKEN" "$S/playable-class/index?namespace=static-forever-eu&locale=fr_FR" \
+            | jq . > data/classes.json || echo '{"classes":[]}' > data/classes.json
+          curl -sf -H "Authorization: Bearer $TOKEN" "$S/playable-race/index?namespace=static-forever-eu&locale=fr_FR" \
+            | jq . > data/races.json || echo '{"races":[]}' > data/races.json
+
+          # Liste des membres simplifiée, triée par niveau
+          jq --slurpfile c data/classes.json --slurpfile r data/races.json '
+            (($c[0].classes // []) | map({(.id|tostring): .name}) | add // {}) as $cl
+            | (($r[0].races // []) | map({(.id|tostring): .name}) | add // {}) as $ra
+            | [.members[] | {
+                nom: "\(.character.name) \(.character.surname // "")",
+                niveau: .character.level,
+                classe: ($cl[.character.playable_class.id|tostring] // .character.playable_class.id),
+                race: ($ra[.character.playable_race.id|tostring] // .character.playable_race.id),
+                rang: .rank }]
+            | sort_by(-.niveau)' data/roster.json > data/membres.json
       - name: Enregistrer
         run: |
           git config user.name "github-actions"
