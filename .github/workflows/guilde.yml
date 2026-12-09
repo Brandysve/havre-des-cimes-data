@@ -15,14 +15,14 @@ jobs:
           BNET_ID: ${{ secrets.BNET_CLIENT_ID }}
           BNET_SECRET: ${{ secrets.BNET_CLIENT_SECRET }}
         run: |
-          set -e
+          set -eo pipefail
           TOKEN=$(curl -sf -u "$BNET_ID:$BNET_SECRET" -d grant_type=client_credentials https://oauth.battle.net/token | jq -r .access_token)
           mkdir -p data
           for p in "" roster achievements activity; do
             name=${p:-guilde}
             curl -sf -H "Authorization: Bearer $TOKEN" \
               "https://eu.api.blizzard.com/data/wow/guild/le-havre-des-cimes${p:+/$p}?namespace=profile-forever-eu&locale=fr_FR" \
-              -o "data/$name.json"
+              | jq . > "data/$name.json"
           done
       - name: Enregistrer
         run: |
