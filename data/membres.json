@@ -35,6 +35,13 @@
     "rang": 3
   },
   {
+    "nom": "Nori Valroc",
+    "niveau": 49,
+    "classe": "Prêtre",
+    "race": "Nain",
+    "rang": 1
+  },
+  {
     "nom": "Zeev Mizet",
     "niveau": 49,
     "classe": "Démoniste",
@@ -42,57 +49,50 @@
     "rang": 3
   },
   {
-    "nom": "Nori Valroc",
-    "niveau": 48,
-    "classe": "Prêtre",
-    "race": "Nain",
-    "rang": 1
-  },
-  {
     "nom": "Isy Zakary",
-    "niveau": 48,
+    "niveau": 49,
     "classe": "Voleur",
     "race": "Elfe de la nuit",
     "rang": 3
   },
   {
     "nom": "Smallx Orange",
-    "niveau": 46,
+    "niveau": 47,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 3
   },
   {
+    "nom": "Étoile Filante",
+    "niveau": 47,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Thorgan Hautecime",
-    "niveau": 46,
+    "niveau": 47,
     "classe": "Chaman",
     "race": "Nain",
     "rang": 0
   },
   {
     "nom": "Ashéliah Tournevent",
-    "niveau": 44,
+    "niveau": 45,
     "classe": "Guerrier",
     "race": "Éolide de l’Ordre suprême",
     "rang": 3
   },
   {
-    "nom": "Étoile Filante",
-    "niveau": 44,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
     "nom": "Bambam Bighelow",
-    "niveau": 44,
+    "niveau": 45,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 3
   },
   {
     "nom": "Töld Askarian",
-    "niveau": 43,
+    "niveau": 44,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 3
@@ -112,6 +112,13 @@
     "rang": 3
   },
   {
+    "nom": "Déaril Ombreciel",
+    "niveau": 37,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 3
+  },
+  {
     "nom": "Uriel Lightofgod",
     "niveau": 36,
     "classe": "Paladin",
@@ -126,18 +133,18 @@
     "rang": 3
   },
   {
-    "nom": "Déaril Ombreciel",
-    "niveau": 36,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 3
-  },
-  {
     "nom": "Bree Anna",
     "niveau": 35,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 3
+  },
+  {
+    "nom": "Grimnir Forgelumière",
+    "niveau": 35,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 1
   },
   {
     "nom": "Lucien Mounier",
@@ -159,13 +166,6 @@
     "classe": "Mage",
     "race": "Humain",
     "rang": 4
-  },
-  {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 34,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 1
   },
   {
     "nom": "Eloria Firefly",
@@ -211,7 +211,7 @@
   },
   {
     "nom": "Rikku Pavupapri",
-    "niveau": 26,
+    "niveau": 27,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
@@ -259,18 +259,18 @@
     "rang": 1
   },
   {
+    "nom": "Dofri Hautecime",
+    "niveau": 18,
+    "classe": "Guerrier",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Vee Kaly",
     "niveau": 17,
     "classe": "Prêtre",
     "race": "Humain",
     "rang": 4
-  },
-  {
-    "nom": "Dofri Hautecime",
-    "niveau": 17,
-    "classe": "Guerrier",
-    "race": "Nain",
-    "rang": 5
   },
   {
     "nom": "Karl Remarks",
@@ -284,7 +284,7 @@
     "niveau": 16,
     "classe": "Chasseur",
     "race": "Nain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Dezephas Crocdorage",
@@ -313,6 +313,13 @@
     "classe": "Chaman",
     "race": "Nain",
     "rang": 4
+  },
+  {
+    "nom": "Cléa Molèttes",
+    "niveau": 12,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 3
   },
   {
     "nom": "Muldes Tournevent",

@@ -108,7 +108,7 @@
         },
         "name": "Ashéliah",
         "id": 629165,
-        "level": 44,
+        "level": 45,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -304,7 +304,7 @@
         },
         "name": "Smallx",
         "id": 1931076,
-        "level": 46,
+        "level": 47,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -332,7 +332,7 @@
         },
         "name": "Grimnir",
         "id": 2192982,
-        "level": 34,
+        "level": 35,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -360,7 +360,7 @@
         },
         "name": "Étoile",
         "id": 2251271,
-        "level": 44,
+        "level": 47,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -472,7 +472,7 @@
         },
         "name": "Déaril",
         "id": 3025569,
-        "level": 36,
+        "level": 37,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -584,7 +584,7 @@
         },
         "name": "Thorgan",
         "id": 4599576,
-        "level": 46,
+        "level": 47,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/7?namespace=static-1.60.1_70399-forever-eu"
@@ -640,7 +640,7 @@
         },
         "name": "Nori",
         "id": 6662814,
-        "level": 48,
+        "level": 49,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -724,7 +724,7 @@
         },
         "name": "Bambam",
         "id": 8904741,
-        "level": 44,
+        "level": 45,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -1032,7 +1032,7 @@
         },
         "name": "Isy",
         "id": 15935309,
-        "level": 48,
+        "level": 49,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1144,7 +1144,7 @@
         },
         "name": "Dofri",
         "id": 53363226,
-        "level": 17,
+        "level": 18,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -1172,7 +1172,7 @@
         },
         "name": "Rikku",
         "id": 53695415,
-        "level": 26,
+        "level": 27,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1256,7 +1256,7 @@
         },
         "name": "Töld",
         "id": 70413690,
-        "level": 43,
+        "level": 44,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1415,7 +1415,7 @@
         "surname": "Tirepoil",
         "slug": "gromnir-tirepoil"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -1472,6 +1472,34 @@
         "slug": "evelyne-defias"
       },
       "rank": 5
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/cl%C3%A9a-mol%C3%A8ttes?namespace=profile-forever-eu"
+        },
+        "name": "Cléa",
+        "id": 194374782,
+        "level": 12,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 8
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Molèttes",
+        "slug": "cléa-molèttes"
+      },
+      "rank": 3
     }
   ]
 }
