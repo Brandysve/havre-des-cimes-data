@@ -1,37 +1,51 @@
 [
   {
     "nom": "Raviel Répurgateur",
-    "niveau": 58,
+    "niveau": 60,
     "classe": "Paladin",
     "race": "Humain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Chibi Iceberry",
     "niveau": 54,
     "classe": "Mage",
     "race": "Gnome",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Damien Pendragon",
-    "niveau": 52,
+    "niveau": 53,
     "classe": "Chasseur",
     "race": "Elfe de la nuit",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Filz Courtemeche",
     "niveau": 51,
     "classe": "Guerrier",
     "race": "Gnome",
-    "rang": 1
+    "rang": 2
+  },
+  {
+    "nom": "Isy Zakary",
+    "niveau": 51,
+    "classe": "Voleur",
+    "race": "Elfe de la nuit",
+    "rang": 5
   },
   {
     "nom": "Étoile Filante",
     "niveau": 50,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
+    "nom": "Adawen Griseplume",
+    "niveau": 50,
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
     "rang": 5
   },
   {
@@ -39,14 +53,14 @@
     "niveau": 50,
     "classe": "Prêtre",
     "race": "Nain",
-    "rang": 1
+    "rang": 2
   },
   {
-    "nom": "Adawen Griseplume",
-    "niveau": 49,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 3
+    "nom": "Zeev Mizet",
+    "niveau": 50,
+    "classe": "Démoniste",
+    "race": "Humain",
+    "rang": 5
   },
   {
     "nom": "Thorgan Hautecime",
@@ -56,144 +70,130 @@
     "rang": 0
   },
   {
-    "nom": "Zeev Mizet",
-    "niveau": 49,
-    "classe": "Démoniste",
-    "race": "Humain",
-    "rang": 3
-  },
-  {
-    "nom": "Isy Zakary",
-    "niveau": 49,
-    "classe": "Voleur",
-    "race": "Elfe de la nuit",
-    "rang": 3
-  },
-  {
     "nom": "Smallx Orange",
     "niveau": 48,
     "classe": "Prêtre",
     "race": "Nain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Ashéliah Tournevent",
-    "niveau": 46,
+    "niveau": 47,
     "classe": "Guerrier",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 3
+    "rang": 2
   },
   {
     "nom": "Töld Askarian",
     "niveau": 46,
     "classe": "Druide",
     "race": "Elfe de la nuit",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Bambam Bighelow",
     "niveau": 45,
     "classe": "Paladin",
     "race": "Nain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Edric Boiserrant",
     "niveau": 42,
     "classe": "Chasseur",
     "race": "Humain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Dadoo Raubairix",
     "niveau": 40,
     "classe": "Voleur",
     "race": "Elfe de la nuit",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Uriel Lightofgod",
     "niveau": 37,
     "classe": "Paladin",
     "race": "Humain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Déaril Ombreciel",
     "niveau": 37,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Légende Vivante",
     "niveau": 36,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 3
+    "rang": 5
+  },
+  {
+    "nom": "Lyséa Moonwhisper",
+    "niveau": 36,
+    "classe": "Mage",
+    "race": "Humain",
+    "rang": 5
   },
   {
     "nom": "Bree Anna",
     "niveau": 35,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Grimnir Forgelumière",
     "niveau": 35,
     "classe": "Paladin",
     "race": "Nain",
-    "rang": 1
+    "rang": 2
   },
   {
     "nom": "Lucien Mounier",
     "niveau": 35,
     "classe": "Chasseur",
     "race": "Nain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Gustave Mounier",
     "niveau": 35,
     "classe": "Guerrier",
     "race": "Nain",
-    "rang": 3
-  },
-  {
-    "nom": "Lyséa Moonwhisper",
-    "niveau": 35,
-    "classe": "Mage",
-    "race": "Humain",
-    "rang": 4
+    "rang": 5
   },
   {
     "nom": "Eloria Firefly",
     "niveau": 34,
     "classe": "Prêtre",
     "race": "Elfe de la nuit",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Morgane Sheireen",
-    "niveau": 33,
+    "niveau": 34,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Thran Quillou",
     "niveau": 33,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Lunéthar Sombrenuit",
     "niveau": 31,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 4
+    "rang": 5
   },
   {
     "nom": "Brume Sylveronce",
@@ -207,49 +207,49 @@
     "niveau": 30,
     "classe": "Guerrier",
     "race": "Gnome",
-    "rang": 3
-  },
-  {
-    "nom": "Rikku Pavupapri",
-    "niveau": 28,
-    "classe": "Voleur",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
+    "nom": "Rikku Pavupapri",
+    "niveau": 29,
+    "classe": "Voleur",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Copélia Bennington",
-    "niveau": 24,
+    "niveau": 25,
     "classe": "Prêtre",
     "race": "Humain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Brokk Tanebière",
     "niveau": 23,
     "classe": "Voleur",
     "race": "Nain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Morgane Sombrâme",
     "niveau": 22,
     "classe": "Démoniste",
     "race": "Humain",
-    "rang": 5
+    "rang": 6
   },
   {
     "nom": "Cleo Aubeclair",
     "niveau": 20,
     "classe": "Paladin",
     "race": "Humain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Thaldon Lestrange",
     "niveau": 19,
     "classe": "Guerrier",
     "race": "Elfe de la nuit",
-    "rang": 4
+    "rang": 7
   },
   {
     "nom": "Durgan Cimesauvage",
@@ -260,30 +260,37 @@
   },
   {
     "nom": "Dofri Hautecime",
-    "niveau": 18,
+    "niveau": 19,
     "classe": "Guerrier",
     "race": "Nain",
-    "rang": 5
+    "rang": 1
   },
   {
     "nom": "Vee Kaly",
     "niveau": 17,
     "classe": "Prêtre",
     "race": "Humain",
-    "rang": 4
+    "rang": 7
   },
   {
     "nom": "Karl Remarks",
     "niveau": 17,
     "classe": "Paladin",
     "race": "Nain",
-    "rang": 5
+    "rang": 6
   },
   {
     "nom": "Gromnir Tirepoil",
     "niveau": 16,
     "classe": "Chasseur",
     "race": "Nain",
+    "rang": 6
+  },
+  {
+    "nom": "Cléa Molèttes",
+    "niveau": 15,
+    "classe": "Mage",
+    "race": "Gnome",
     "rang": 5
   },
   {
@@ -291,42 +298,35 @@
     "niveau": 14,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 4
-  },
-  {
-    "nom": "Cléa Molèttes",
-    "niveau": 14,
-    "classe": "Mage",
-    "race": "Gnome",
-    "rang": 3
+    "rang": 7
   },
   {
     "nom": "Dana Boismoussu",
     "niveau": 13,
     "classe": "Guerrier",
     "race": "Humain",
-    "rang": 3
+    "rang": 5
   },
   {
     "nom": "Tighlia Tournevent",
     "niveau": 12,
     "classe": "Voleur",
     "race": "Humain",
-    "rang": 5
+    "rang": 3
   },
   {
     "nom": "Ashaa Stormbringer",
     "niveau": 12,
     "classe": "Chaman",
     "race": "Nain",
-    "rang": 4
+    "rang": 7
   },
   {
     "nom": "Muldes Tournevent",
     "niveau": 10,
     "classe": "Mage",
     "race": "Humain",
-    "rang": 5
+    "rang": 3
   },
   {
     "nom": "Balthimor Givrerune",
@@ -340,34 +340,48 @@
     "niveau": 10,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 5
+    "rang": 6
   },
   {
     "nom": "Cleo Brûlorage",
     "niveau": 9,
     "classe": "Chaman",
     "race": "Nain",
-    "rang": 5
+    "rang": 6
+  },
+  {
+    "nom": "Albert Hellstein",
+    "niveau": 7,
+    "classe": "Démoniste",
+    "race": "Gnome",
+    "rang": 3
+  },
+  {
+    "nom": "Igor Surinof",
+    "niveau": 6,
+    "classe": "Voleur",
+    "race": "Gnome",
+    "rang": 3
   },
   {
     "nom": "Nicolas Sarkomage",
     "niveau": 2,
     "classe": "Mage",
     "race": "Gnome",
-    "rang": 5
+    "rang": 6
   },
   {
     "nom": "Frère Doug",
     "niveau": 1,
     "classe": "Prêtre",
     "race": "Nain",
-    "rang": 5
+    "rang": 3
   },
   {
     "nom": "Evelyne Defias",
     "niveau": 1,
     "classe": "Voleur",
     "race": "Humain",
-    "rang": 5
+    "rang": 3
   }
 ]

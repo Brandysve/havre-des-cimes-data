@@ -43,7 +43,7 @@
         "surname": "Tournevent",
         "slug": "muldes-tournevent"
       },
-      "rank": 5
+      "rank": 3
     },
     {
       "character": {
@@ -52,7 +52,7 @@
         },
         "name": "Damien",
         "id": 578777,
-        "level": 52,
+        "level": 53,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
@@ -71,7 +71,7 @@
         "surname": "Pendragon",
         "slug": "damien-pendragon"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -99,7 +99,7 @@
         "surname": "Lightofgod",
         "slug": "uriel-lightofgod"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -108,7 +108,7 @@
         },
         "name": "Ashéliah",
         "id": 629165,
-        "level": 46,
+        "level": 47,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -127,7 +127,7 @@
         "surname": "Tournevent",
         "slug": "ashéliah-tournevent"
       },
-      "rank": 3
+      "rank": 2
     },
     {
       "character": {
@@ -183,7 +183,7 @@
         "surname": "Tanebière",
         "slug": "brokk-tanebière"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -239,7 +239,7 @@
         "surname": "Tournevent",
         "slug": "tighlia-tournevent"
       },
-      "rank": 5
+      "rank": 3
     },
     {
       "character": {
@@ -267,7 +267,7 @@
         "surname": "Anna",
         "slug": "bree-anna"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -295,7 +295,7 @@
         "surname": "Boiserrant",
         "slug": "edric-boiserrant"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -323,7 +323,7 @@
         "surname": "Orange",
         "slug": "smallx-orange"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -351,7 +351,7 @@
         "surname": "Forgelumière",
         "slug": "grimnir-forgelumière"
       },
-      "rank": 1
+      "rank": 2
     },
     {
       "character": {
@@ -379,7 +379,7 @@
         "surname": "Filante",
         "slug": "étoile-filante"
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "character": {
@@ -407,7 +407,7 @@
         "surname": "Aubeclair",
         "slug": "cleo-aubeclair"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -435,7 +435,7 @@
         "surname": "Vivante",
         "slug": "légende-vivante"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -444,7 +444,7 @@
         },
         "name": "Adawen",
         "id": 2516027,
-        "level": 49,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -463,7 +463,7 @@
         "surname": "Griseplume",
         "slug": "adawen-griseplume"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -491,7 +491,7 @@
         "surname": "Ombreciel",
         "slug": "déaril-ombreciel"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -519,7 +519,7 @@
         "surname": "Doug",
         "slug": "frère-doug"
       },
-      "rank": 5
+      "rank": 3
     },
     {
       "character": {
@@ -547,7 +547,7 @@
         "surname": "Iceberry",
         "slug": "chibi-iceberry"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -575,7 +575,7 @@
         "surname": "Sombrâme",
         "slug": "morgane-sombrâme"
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "character": {
@@ -631,7 +631,7 @@
         "surname": "Lestrange",
         "slug": "thaldon-lestrange"
       },
-      "rank": 4
+      "rank": 7
     },
     {
       "character": {
@@ -659,7 +659,7 @@
         "surname": "Valroc",
         "slug": "nori-valroc"
       },
-      "rank": 1
+      "rank": 2
     },
     {
       "character": {
@@ -687,7 +687,7 @@
         "surname": "Kaly",
         "slug": "vee-kaly"
       },
-      "rank": 4
+      "rank": 7
     },
     {
       "character": {
@@ -696,7 +696,7 @@
         },
         "name": "Zeev",
         "id": 6759667,
-        "level": 49,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-eu"
@@ -715,7 +715,7 @@
         "surname": "Mizet",
         "slug": "zeev-mizet"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -743,7 +743,7 @@
         "surname": "Bighelow",
         "slug": "bambam-bighelow"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -771,7 +771,7 @@
         "surname": "Courtemeche",
         "slug": "filz-courtemeche"
       },
-      "rank": 1
+      "rank": 2
     },
     {
       "character": {
@@ -780,7 +780,7 @@
         },
         "name": "Copélia",
         "id": 10093466,
-        "level": 24,
+        "level": 25,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -799,7 +799,7 @@
         "surname": "Bennington",
         "slug": "copélia-bennington"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -808,7 +808,7 @@
         },
         "name": "Raviel",
         "id": 10609738,
-        "level": 58,
+        "level": 60,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -827,7 +827,7 @@
         "surname": "Répurgateur",
         "slug": "raviel-répurgateur"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -855,7 +855,7 @@
         "surname": "Firefly",
         "slug": "eloria-firefly"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -883,7 +883,7 @@
         "surname": "Mounier",
         "slug": "lucien-mounier"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -911,7 +911,7 @@
         "surname": "Crocdorage",
         "slug": "dezephas-crocdorage"
       },
-      "rank": 4
+      "rank": 7
     },
     {
       "character": {
@@ -939,7 +939,7 @@
         "surname": "Mounier",
         "slug": "gustave-mounier"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -967,7 +967,7 @@
         "surname": "Stormbringer",
         "slug": "ashaa-stormbringer"
       },
-      "rank": 4
+      "rank": 7
     },
     {
       "character": {
@@ -995,7 +995,7 @@
         "surname": "Boismoussu",
         "slug": "dana-boismoussu"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -1032,7 +1032,7 @@
         },
         "name": "Isy",
         "id": 15935309,
-        "level": 49,
+        "level": 51,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1051,7 +1051,7 @@
         "surname": "Zakary",
         "slug": "isy-zakary"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -1079,7 +1079,7 @@
         "surname": "Sombrenuit",
         "slug": "lunéthar-sombrenuit"
       },
-      "rank": 4
+      "rank": 5
     },
     {
       "character": {
@@ -1107,7 +1107,7 @@
         "surname": "Briseboulon",
         "slug": "brynhilde-briseboulon"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -1135,7 +1135,7 @@
         "surname": "Brûlorage",
         "slug": "cleo-brûlorage"
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "character": {
@@ -1144,7 +1144,7 @@
         },
         "name": "Dofri",
         "id": 53363226,
-        "level": 18,
+        "level": 19,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -1163,7 +1163,7 @@
         "surname": "Hautecime",
         "slug": "dofri-hautecime"
       },
-      "rank": 5
+      "rank": 1
     },
     {
       "character": {
@@ -1172,7 +1172,7 @@
         },
         "name": "Rikku",
         "id": 53695415,
-        "level": 28,
+        "level": 29,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1191,7 +1191,7 @@
         "surname": "Pavupapri",
         "slug": "rikku-pavupapri"
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "character": {
@@ -1219,7 +1219,7 @@
         "surname": "Raubairix",
         "slug": "dadoo-raubairix"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -1247,7 +1247,7 @@
         "surname": "Hautvent",
         "slug": "erius-hautvent"
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "character": {
@@ -1275,7 +1275,7 @@
         "surname": "Askarian",
         "slug": "töld-askarian"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -1303,7 +1303,7 @@
         "surname": "Remarks",
         "slug": "karl-remarks"
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "character": {
@@ -1312,7 +1312,7 @@
         },
         "name": "Lyséa",
         "id": 130721035,
-        "level": 35,
+        "level": 36,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1331,7 +1331,7 @@
         "surname": "Moonwhisper",
         "slug": "lyséa-moonwhisper"
       },
-      "rank": 4
+      "rank": 5
     },
     {
       "character": {
@@ -1340,7 +1340,7 @@
         },
         "name": "Morgane",
         "id": 131855493,
-        "level": 33,
+        "level": 34,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1359,7 +1359,7 @@
         "surname": "Sheireen",
         "slug": "morgane-sheireen"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -1387,7 +1387,7 @@
         "surname": "Quillou",
         "slug": "thran-quillou"
       },
-      "rank": 3
+      "rank": 5
     },
     {
       "character": {
@@ -1415,7 +1415,7 @@
         "surname": "Tirepoil",
         "slug": "gromnir-tirepoil"
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "character": {
@@ -1443,7 +1443,7 @@
         "surname": "Sarkomage",
         "slug": "nicolas-sarkomage"
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "character": {
@@ -1471,7 +1471,7 @@
         "surname": "Defias",
         "slug": "evelyne-defias"
       },
-      "rank": 5
+      "rank": 3
     },
     {
       "character": {
@@ -1480,7 +1480,7 @@
         },
         "name": "Cléa",
         "id": 194374782,
-        "level": 14,
+        "level": 15,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1498,6 +1498,62 @@
         },
         "surname": "Molèttes",
         "slug": "cléa-molèttes"
+      },
+      "rank": 5
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/igor-surinof?namespace=profile-forever-eu"
+        },
+        "name": "Igor",
+        "id": 77057182,
+        "level": 6,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 4
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Surinof",
+        "slug": "igor-surinof"
+      },
+      "rank": 3
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/albert-hellstein?namespace=profile-forever-eu"
+        },
+        "name": "Albert",
+        "id": 194872686,
+        "level": 7,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 9
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Hellstein",
+        "slug": "albert-hellstein"
       },
       "rank": 3
     }
