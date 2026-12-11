@@ -80,7 +80,7 @@
         },
         "name": "Uriel",
         "id": 581984,
-        "level": 36,
+        "level": 37,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -108,7 +108,7 @@
         },
         "name": "Ashéliah",
         "id": 629165,
-        "level": 45,
+        "level": 46,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -276,7 +276,7 @@
         },
         "name": "Edric",
         "id": 1884612,
-        "level": 40,
+        "level": 42,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
@@ -304,7 +304,7 @@
         },
         "name": "Smallx",
         "id": 1931076,
-        "level": 47,
+        "level": 48,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -360,7 +360,7 @@
         },
         "name": "Étoile",
         "id": 2251271,
-        "level": 47,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -528,7 +528,7 @@
         },
         "name": "Chibi",
         "id": 3207260,
-        "level": 53,
+        "level": 54,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -584,7 +584,7 @@
         },
         "name": "Thorgan",
         "id": 4599576,
-        "level": 47,
+        "level": 49,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/7?namespace=static-1.60.1_70399-forever-eu"
@@ -640,7 +640,7 @@
         },
         "name": "Nori",
         "id": 6662814,
-        "level": 49,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -752,7 +752,7 @@
         },
         "name": "Filz",
         "id": 9417033,
-        "level": 50,
+        "level": 51,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -808,7 +808,7 @@
         },
         "name": "Raviel",
         "id": 10609738,
-        "level": 57,
+        "level": 58,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -836,7 +836,7 @@
         },
         "name": "Eloria",
         "id": 11513599,
-        "level": 33,
+        "level": 34,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -1004,7 +1004,7 @@
         },
         "name": "Durgan",
         "id": 15548340,
-        "level": 18,
+        "level": 19,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
@@ -1172,7 +1172,7 @@
         },
         "name": "Rikku",
         "id": 53695415,
-        "level": 27,
+        "level": 28,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1256,7 +1256,7 @@
         },
         "name": "Töld",
         "id": 70413690,
-        "level": 44,
+        "level": 46,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1340,7 +1340,7 @@
         },
         "name": "Morgane",
         "id": 131855493,
-        "level": 32,
+        "level": 33,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1368,7 +1368,7 @@
         },
         "name": "Thran",
         "id": 134539796,
-        "level": 32,
+        "level": 33,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1480,7 +1480,7 @@
         },
         "name": "Cléa",
         "id": 194374782,
-        "level": 12,
+        "level": 14,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
