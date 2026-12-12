@@ -332,7 +332,7 @@
         },
         "name": "Grimnir",
         "id": 2192982,
-        "level": 35,
+        "level": 36,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -444,7 +444,7 @@
         },
         "name": "Adawen",
         "id": 2516027,
-        "level": 50,
+        "level": 51,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -584,7 +584,7 @@
         },
         "name": "Thorgan",
         "id": 4599576,
-        "level": 49,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/7?namespace=static-1.60.1_70399-forever-eu"
@@ -724,7 +724,7 @@
         },
         "name": "Bambam",
         "id": 8904741,
-        "level": 45,
+        "level": 46,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -892,7 +892,7 @@
         },
         "name": "Dezephas",
         "id": 12934220,
-        "level": 14,
+        "level": 15,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1004,7 +1004,7 @@
         },
         "name": "Durgan",
         "id": 15548340,
-        "level": 19,
+        "level": 20,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
@@ -1032,7 +1032,7 @@
         },
         "name": "Isy",
         "id": 15935309,
-        "level": 51,
+        "level": 52,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1060,7 +1060,7 @@
         },
         "name": "Lunéthar",
         "id": 18626080,
-        "level": 31,
+        "level": 32,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1256,7 +1256,7 @@
         },
         "name": "Töld",
         "id": 70413690,
-        "level": 46,
+        "level": 47,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1276,6 +1276,34 @@
         "slug": "töld-askarian"
       },
       "rank": 5
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/igor-surinof?namespace=profile-forever-eu"
+        },
+        "name": "Igor",
+        "id": 77057182,
+        "level": 6,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 4
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Surinof",
+        "slug": "igor-surinof"
+      },
+      "rank": 3
     },
     {
       "character": {
@@ -1420,6 +1448,34 @@
     {
       "character": {
         "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/boris-casseb%C3%BBche?namespace=profile-forever-eu"
+        },
+        "name": "Boris",
+        "id": 179983586,
+        "level": 6,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 1
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Cassebûche",
+        "slug": "boris-cassebûche"
+      },
+      "rank": 3
+    },
+    {
+      "character": {
+        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/nicolas-sarkomage?namespace=profile-forever-eu"
         },
         "name": "Nicolas",
@@ -1452,7 +1508,7 @@
         },
         "name": "Evelyne",
         "id": 189163076,
-        "level": 1,
+        "level": 7,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1504,34 +1560,6 @@
     {
       "character": {
         "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/igor-surinof?namespace=profile-forever-eu"
-        },
-        "name": "Igor",
-        "id": 77057182,
-        "level": 6,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 4
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 7
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Surinof",
-        "slug": "igor-surinof"
-      },
-      "rank": 3
-    },
-    {
-      "character": {
-        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/albert-hellstein?namespace=profile-forever-eu"
         },
         "name": "Albert",
@@ -1556,6 +1584,62 @@
         "slug": "albert-hellstein"
       },
       "rank": 3
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/dadoo-magestix?namespace=profile-forever-eu"
+        },
+        "name": "Dadoo",
+        "id": 196100424,
+        "level": 4,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 8
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Magestix",
+        "slug": "dadoo-magestix"
+      },
+      "rank": 6
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/poilofiona-lhirsute?namespace=profile-forever-eu"
+        },
+        "name": "Poilofiona",
+        "id": 13023730,
+        "level": 27,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 4
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/95?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 95
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Lhirsute",
+        "slug": "poilofiona-lhirsute"
+      },
+      "rank": 6
     }
   ]
 }

@@ -21,18 +21,25 @@
     "rang": 5
   },
   {
+    "nom": "Isy Zakary",
+    "niveau": 52,
+    "classe": "Voleur",
+    "race": "Elfe de la nuit",
+    "rang": 5
+  },
+  {
+    "nom": "Adawen Griseplume",
+    "niveau": 51,
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
+    "rang": 5
+  },
+  {
     "nom": "Filz Courtemeche",
     "niveau": 51,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 2
-  },
-  {
-    "nom": "Isy Zakary",
-    "niveau": 51,
-    "classe": "Voleur",
-    "race": "Elfe de la nuit",
-    "rang": 5
   },
   {
     "nom": "Étoile Filante",
@@ -42,11 +49,11 @@
     "rang": 6
   },
   {
-    "nom": "Adawen Griseplume",
+    "nom": "Thorgan Hautecime",
     "niveau": 50,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 5
+    "classe": "Chaman",
+    "race": "Nain",
+    "rang": 0
   },
   {
     "nom": "Nori Valroc",
@@ -61,13 +68,6 @@
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 5
-  },
-  {
-    "nom": "Thorgan Hautecime",
-    "niveau": 49,
-    "classe": "Chaman",
-    "race": "Nain",
-    "rang": 0
   },
   {
     "nom": "Smallx Orange",
@@ -85,14 +85,14 @@
   },
   {
     "nom": "Töld Askarian",
-    "niveau": 46,
+    "niveau": 47,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 5
   },
   {
     "nom": "Bambam Bighelow",
-    "niveau": 45,
+    "niveau": 46,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 5
@@ -126,6 +126,13 @@
     "rang": 5
   },
   {
+    "nom": "Grimnir Forgelumière",
+    "niveau": 36,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 2
+  },
+  {
     "nom": "Légende Vivante",
     "niveau": 36,
     "classe": "Druide",
@@ -145,13 +152,6 @@
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
-  },
-  {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 35,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 2
   },
   {
     "nom": "Lucien Mounier",
@@ -190,7 +190,7 @@
   },
   {
     "nom": "Lunéthar Sombrenuit",
-    "niveau": 31,
+    "niveau": 32,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
@@ -212,6 +212,13 @@
   {
     "nom": "Rikku Pavupapri",
     "niveau": 29,
+    "classe": "Voleur",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
+    "nom": "Poilofiona Lhirsute",
+    "niveau": 27,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
@@ -245,18 +252,18 @@
     "rang": 5
   },
   {
+    "nom": "Durgan Cimesauvage",
+    "niveau": 20,
+    "classe": "Chasseur",
+    "race": "Nain",
+    "rang": 1
+  },
+  {
     "nom": "Thaldon Lestrange",
     "niveau": 19,
     "classe": "Guerrier",
     "race": "Elfe de la nuit",
     "rang": 7
-  },
-  {
-    "nom": "Durgan Cimesauvage",
-    "niveau": 19,
-    "classe": "Chasseur",
-    "race": "Nain",
-    "rang": 1
   },
   {
     "nom": "Dofri Hautecime",
@@ -287,18 +294,18 @@
     "rang": 6
   },
   {
+    "nom": "Dezephas Crocdorage",
+    "niveau": 15,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 7
+  },
+  {
     "nom": "Cléa Molèttes",
     "niveau": 15,
     "classe": "Mage",
     "race": "Gnome",
     "rang": 5
-  },
-  {
-    "nom": "Dezephas Crocdorage",
-    "niveau": 14,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 7
   },
   {
     "nom": "Dana Boismoussu",
@@ -350,6 +357,13 @@
     "rang": 6
   },
   {
+    "nom": "Evelyne Defias",
+    "niveau": 7,
+    "classe": "Voleur",
+    "race": "Humain",
+    "rang": 3
+  },
+  {
     "nom": "Albert Hellstein",
     "niveau": 7,
     "classe": "Démoniste",
@@ -364,6 +378,20 @@
     "rang": 3
   },
   {
+    "nom": "Boris Cassebûche",
+    "niveau": 6,
+    "classe": "Guerrier",
+    "race": "Gnome",
+    "rang": 3
+  },
+  {
+    "nom": "Dadoo Magestix",
+    "niveau": 4,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 6
+  },
+  {
     "nom": "Nicolas Sarkomage",
     "niveau": 2,
     "classe": "Mage",
@@ -375,13 +403,6 @@
     "niveau": 1,
     "classe": "Prêtre",
     "race": "Nain",
-    "rang": 3
-  },
-  {
-    "nom": "Evelyne Defias",
-    "niveau": 1,
-    "classe": "Voleur",
-    "race": "Humain",
     "rang": 3
   }
 ]
