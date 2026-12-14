@@ -1,9 +1,9 @@
 [
   {
-    "nom": "Raviel Répurgateur",
-    "niveau": 60,
-    "classe": "Paladin",
-    "race": "Humain",
+    "nom": "Isy Zakary",
+    "niveau": 56,
+    "classe": "Voleur",
+    "race": "Elfe de la nuit",
     "rang": 5
   },
   {
@@ -21,10 +21,10 @@
     "rang": 5
   },
   {
-    "nom": "Isy Zakary",
-    "niveau": 54,
-    "classe": "Voleur",
-    "race": "Elfe de la nuit",
+    "nom": "Zeev Mizet",
+    "niveau": 52,
+    "classe": "Démoniste",
+    "race": "Humain",
     "rang": 5
   },
   {
@@ -49,11 +49,11 @@
     "rang": 0
   },
   {
-    "nom": "Zeev Mizet",
+    "nom": "Nori Valroc",
     "niveau": 51,
-    "classe": "Démoniste",
-    "race": "Humain",
-    "rang": 5
+    "classe": "Prêtre",
+    "race": "Nain",
+    "rang": 2
   },
   {
     "nom": "Étoile Filante",
@@ -63,43 +63,36 @@
     "rang": 6
   },
   {
-    "nom": "Nori Valroc",
-    "niveau": 50,
-    "classe": "Prêtre",
-    "race": "Nain",
-    "rang": 2
-  },
-  {
     "nom": "Ashéliah Tournevent",
-    "niveau": 48,
+    "niveau": 49,
     "classe": "Guerrier",
     "race": "Éolide de l’Ordre suprême",
     "rang": 2
   },
   {
     "nom": "Smallx Orange",
-    "niveau": 48,
+    "niveau": 49,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
   },
   {
-    "nom": "Bambam Bighelow",
-    "niveau": 47,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 5
-  },
-  {
     "nom": "Töld Askarian",
-    "niveau": 47,
+    "niveau": 49,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 5
   },
   {
+    "nom": "Bambam Bighelow",
+    "niveau": 48,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Edric Boiserrant",
-    "niveau": 42,
+    "niveau": 43,
     "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
@@ -113,24 +106,45 @@
   },
   {
     "nom": "Déaril Ombreciel",
-    "niveau": 38,
+    "niveau": 39,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
     "nom": "Uriel Lightofgod",
-    "niveau": 37,
+    "niveau": 38,
     "classe": "Paladin",
     "race": "Humain",
     "rang": 5
   },
   {
+    "nom": "Gustave Mounier",
+    "niveau": 38,
+    "classe": "Guerrier",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
+    "nom": "Lyséa Moonwhisper",
+    "niveau": 38,
+    "classe": "Mage",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
     "nom": "Grimnir Forgelumière",
-    "niveau": 36,
+    "niveau": 37,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 2
+  },
+  {
+    "nom": "Lucien Mounier",
+    "niveau": 37,
+    "classe": "Chasseur",
+    "race": "Nain",
+    "rang": 5
   },
   {
     "nom": "Légende Vivante",
@@ -140,10 +154,10 @@
     "rang": 5
   },
   {
-    "nom": "Lyséa Moonwhisper",
+    "nom": "Morgane Sheireen",
     "niveau": 36,
-    "classe": "Mage",
-    "race": "Humain",
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -154,21 +168,7 @@
     "rang": 5
   },
   {
-    "nom": "Lucien Mounier",
-    "niveau": 35,
-    "classe": "Chasseur",
-    "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Gustave Mounier",
-    "niveau": 35,
-    "classe": "Guerrier",
-    "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Morgane Sheireen",
+    "nom": "Thran Quillou",
     "niveau": 35,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
@@ -182,13 +182,6 @@
     "rang": 5
   },
   {
-    "nom": "Thran Quillou",
-    "niveau": 34,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
     "nom": "Lunéthar Sombrenuit",
     "niveau": 32,
     "classe": "Druide",
@@ -197,7 +190,7 @@
   },
   {
     "nom": "Brynhilde Briseboulon",
-    "niveau": 31,
+    "niveau": 32,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 5
@@ -273,6 +266,13 @@
     "rang": 1
   },
   {
+    "nom": "Cléa Molèttes",
+    "niveau": 19,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 5
+  },
+  {
     "nom": "Hyrkann Zakary",
     "niveau": 18,
     "classe": "Chaman",
@@ -292,13 +292,6 @@
     "classe": "Paladin",
     "race": "Nain",
     "rang": 6
-  },
-  {
-    "nom": "Cléa Molèttes",
-    "niveau": 17,
-    "classe": "Mage",
-    "race": "Gnome",
-    "rang": 5
   },
   {
     "nom": "Gromnir Tirepoil",
@@ -404,6 +397,13 @@
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 3
+  },
+  {
+    "nom": "Telma Askarian",
+    "niveau": 6,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
   },
   {
     "nom": "Nicolas Sarkomage",
