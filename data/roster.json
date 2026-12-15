@@ -108,7 +108,7 @@
         },
         "name": "Ashéliah",
         "id": 629165,
-        "level": 49,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -248,7 +248,7 @@
         },
         "name": "Bree",
         "id": 1386104,
-        "level": 35,
+        "level": 36,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -444,7 +444,7 @@
         },
         "name": "Adawen",
         "id": 2516027,
-        "level": 51,
+        "level": 52,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -528,7 +528,7 @@
         },
         "name": "Chibi",
         "id": 3207260,
-        "level": 55,
+        "level": 57,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -584,7 +584,7 @@
         },
         "name": "Thorgan",
         "id": 4599576,
-        "level": 51,
+        "level": 52,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/7?namespace=static-1.60.1_70399-forever-eu"
@@ -724,7 +724,7 @@
         },
         "name": "Bambam",
         "id": 8904741,
-        "level": 48,
+        "level": 49,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -752,7 +752,7 @@
         },
         "name": "Filz",
         "id": 9417033,
-        "level": 52,
+        "level": 53,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -836,7 +836,7 @@
         },
         "name": "Lucien",
         "id": 12933884,
-        "level": 37,
+        "level": 38,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
@@ -1032,7 +1032,7 @@
         },
         "name": "Isy",
         "id": 15935309,
-        "level": 56,
+        "level": 57,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1088,7 +1088,7 @@
         },
         "name": "Brynhilde",
         "id": 32359735,
-        "level": 32,
+        "level": 33,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -1368,7 +1368,7 @@
         },
         "name": "Lyséa",
         "id": 130721035,
-        "level": 38,
+        "level": 39,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1396,7 +1396,7 @@
         },
         "name": "Morgane",
         "id": 131855493,
-        "level": 36,
+        "level": 37,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1564,7 +1564,7 @@
         },
         "name": "Cléa",
         "id": 194374782,
-        "level": 19,
+        "level": 22,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1676,7 +1676,7 @@
         },
         "name": "Telma",
         "id": 196262619,
-        "level": 6,
+        "level": 7,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1694,6 +1694,34 @@
         },
         "surname": "Askarian",
         "slug": "telma-askarian"
+      },
+      "rank": 6
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/zyris-zakary?namespace=profile-forever-eu"
+        },
+        "name": "Zyris",
+        "id": 7818876,
+        "level": 1,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 2
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/1?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 1
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Zakary",
+        "slug": "zyris-zakary"
       },
       "rank": 6
     }
