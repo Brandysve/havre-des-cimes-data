@@ -136,7 +136,7 @@
         },
         "name": "Balthimor",
         "id": 667053,
-        "level": 10,
+        "level": 12,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -416,7 +416,7 @@
         },
         "name": "Légende",
         "id": 2410082,
-        "level": 37,
+        "level": 40,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1256,7 +1256,7 @@
         },
         "name": "Töld",
         "id": 70413690,
-        "level": 50,
+        "level": 51,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1424,7 +1424,7 @@
         },
         "name": "Thran",
         "id": 134539796,
-        "level": 36,
+        "level": 37,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1564,7 +1564,7 @@
         },
         "name": "Cléa",
         "id": 194374782,
-        "level": 23,
+        "level": 25,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"

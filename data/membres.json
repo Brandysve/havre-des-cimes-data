@@ -56,6 +56,13 @@
     "rang": 5
   },
   {
+    "nom": "Töld Askarian",
+    "niveau": 51,
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
+    "rang": 5
+  },
+  {
     "nom": "Ashéliah Tournevent",
     "niveau": 50,
     "classe": "Guerrier",
@@ -77,13 +84,6 @@
     "rang": 6
   },
   {
-    "nom": "Töld Askarian",
-    "niveau": 50,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
     "nom": "Bambam Bighelow",
     "niveau": 49,
     "classe": "Paladin",
@@ -95,6 +95,13 @@
     "niveau": 44,
     "classe": "Chasseur",
     "race": "Humain",
+    "rang": 5
+  },
+  {
+    "nom": "Légende Vivante",
+    "niveau": 40,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -154,7 +161,7 @@
     "rang": 5
   },
   {
-    "nom": "Légende Vivante",
+    "nom": "Thran Quillou",
     "niveau": 37,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
@@ -164,13 +171,6 @@
     "nom": "Bree Anna",
     "niveau": 36,
     "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Thran Quillou",
-    "niveau": 36,
-    "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
@@ -224,17 +224,17 @@
     "rang": 5
   },
   {
+    "nom": "Cléa Molèttes",
+    "niveau": 25,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 5
+  },
+  {
     "nom": "Brokk Tanebière",
     "niveau": 23,
     "classe": "Voleur",
     "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Cléa Molèttes",
-    "niveau": 23,
-    "classe": "Mage",
-    "race": "Gnome",
     "rang": 5
   },
   {
@@ -308,6 +308,13 @@
     "rang": 5
   },
   {
+    "nom": "Balthimor Givrerune",
+    "niveau": 12,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 1
+  },
+  {
     "nom": "Tighlia Tournevent",
     "niveau": 12,
     "classe": "Voleur",
@@ -334,13 +341,6 @@
     "classe": "Mage",
     "race": "Humain",
     "rang": 3
-  },
-  {
-    "nom": "Balthimor Givrerune",
-    "niveau": 10,
-    "classe": "Mage",
-    "race": "Gnome",
-    "rang": 1
   },
   {
     "nom": "Erius Hautvent",
