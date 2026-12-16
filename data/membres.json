@@ -1,5 +1,12 @@
 [
   {
+    "nom": "Isy Zakary",
+    "niveau": 59,
+    "classe": "Voleur",
+    "race": "Elfe de la nuit",
+    "rang": 5
+  },
+  {
     "nom": "Chibi Iceberry",
     "niveau": 57,
     "classe": "Mage",
@@ -7,18 +14,25 @@
     "rang": 5
   },
   {
-    "nom": "Isy Zakary",
-    "niveau": 57,
-    "classe": "Voleur",
+    "nom": "Damien Pendragon",
+    "niveau": 55,
+    "classe": "Chasseur",
     "race": "Elfe de la nuit",
     "rang": 5
   },
   {
-    "nom": "Damien Pendragon",
-    "niveau": 54,
-    "classe": "Chasseur",
-    "race": "Elfe de la nuit",
-    "rang": 5
+    "nom": "Thorgan Hautecime",
+    "niveau": 53,
+    "classe": "Chaman",
+    "race": "Nain",
+    "rang": 0
+  },
+  {
+    "nom": "Nori Valroc",
+    "niveau": 53,
+    "classe": "Prêtre",
+    "race": "Nain",
+    "rang": 2
   },
   {
     "nom": "Filz Courtemeche",
@@ -35,25 +49,11 @@
     "rang": 5
   },
   {
-    "nom": "Thorgan Hautecime",
-    "niveau": 52,
-    "classe": "Chaman",
-    "race": "Nain",
-    "rang": 0
-  },
-  {
     "nom": "Zeev Mizet",
     "niveau": 52,
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 5
-  },
-  {
-    "nom": "Nori Valroc",
-    "niveau": 51,
-    "classe": "Prêtre",
-    "race": "Nain",
-    "rang": 2
   },
   {
     "nom": "Ashéliah Tournevent",
@@ -63,6 +63,13 @@
     "rang": 2
   },
   {
+    "nom": "Smallx Orange",
+    "niveau": 50,
+    "classe": "Prêtre",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Étoile Filante",
     "niveau": 50,
     "classe": "Mage",
@@ -70,10 +77,10 @@
     "rang": 6
   },
   {
-    "nom": "Smallx Orange",
-    "niveau": 49,
-    "classe": "Prêtre",
-    "race": "Nain",
+    "nom": "Töld Askarian",
+    "niveau": 50,
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
     "rang": 5
   },
   {
@@ -84,15 +91,8 @@
     "rang": 5
   },
   {
-    "nom": "Töld Askarian",
-    "niveau": 49,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
     "nom": "Edric Boiserrant",
-    "niveau": 43,
+    "niveau": 44,
     "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
@@ -112,6 +112,13 @@
     "rang": 5
   },
   {
+    "nom": "Gustave Mounier",
+    "niveau": 39,
+    "classe": "Guerrier",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Lyséa Moonwhisper",
     "niveau": 39,
     "classe": "Mage",
@@ -126,6 +133,13 @@
     "rang": 5
   },
   {
+    "nom": "Grimnir Forgelumière",
+    "niveau": 38,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 2
+  },
+  {
     "nom": "Lucien Mounier",
     "niveau": 38,
     "classe": "Chasseur",
@@ -133,21 +147,14 @@
     "rang": 5
   },
   {
-    "nom": "Gustave Mounier",
+    "nom": "Morgane Sheireen",
     "niveau": 38,
-    "classe": "Guerrier",
-    "race": "Nain",
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 37,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 2
-  },
-  {
-    "nom": "Morgane Sheireen",
+    "nom": "Légende Vivante",
     "niveau": 37,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
@@ -161,15 +168,8 @@
     "rang": 5
   },
   {
-    "nom": "Légende Vivante",
-    "niveau": 36,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
     "nom": "Thran Quillou",
-    "niveau": 35,
+    "niveau": 36,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
@@ -183,7 +183,7 @@
   },
   {
     "nom": "Brynhilde Briseboulon",
-    "niveau": 33,
+    "niveau": 34,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 5
@@ -203,15 +203,15 @@
     "rang": 1
   },
   {
-    "nom": "Rikku Pavupapri",
+    "nom": "Poilofiona Lhirsute",
     "niveau": 30,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
   },
   {
-    "nom": "Poilofiona Lhirsute",
-    "niveau": 29,
+    "nom": "Rikku Pavupapri",
+    "niveau": 30,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
@@ -231,18 +231,18 @@
     "rang": 5
   },
   {
+    "nom": "Cléa Molèttes",
+    "niveau": 23,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 5
+  },
+  {
     "nom": "Morgane Sombrâme",
     "niveau": 22,
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 6
-  },
-  {
-    "nom": "Cléa Molèttes",
-    "niveau": 22,
-    "classe": "Mage",
-    "race": "Gnome",
-    "rang": 5
   },
   {
     "nom": "Cleo Aubeclair",
@@ -257,13 +257,6 @@
     "classe": "Chasseur",
     "race": "Nain",
     "rang": 1
-  },
-  {
-    "nom": "Thaldon Lestrange",
-    "niveau": 19,
-    "classe": "Guerrier",
-    "race": "Elfe de la nuit",
-    "rang": 7
   },
   {
     "nom": "Dofri Hautecime",
@@ -364,6 +357,13 @@
     "rang": 6
   },
   {
+    "nom": "Telma Askarian",
+    "niveau": 8,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Evelyne Defias",
     "niveau": 7,
     "classe": "Voleur",
@@ -382,13 +382,6 @@
     "niveau": 7,
     "classe": "Druide",
     "race": "Elfe de la nuit",
-    "rang": 6
-  },
-  {
-    "nom": "Telma Askarian",
-    "niveau": 7,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 6
   },
   {
