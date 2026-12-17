@@ -22,7 +22,7 @@
   },
   {
     "nom": "Nori Valroc",
-    "niveau": 54,
+    "niveau": 55,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 2
@@ -49,6 +49,13 @@
     "rang": 5
   },
   {
+    "nom": "Ashéliah Tournevent",
+    "niveau": 52,
+    "classe": "Guerrier",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 2
+  },
+  {
     "nom": "Adawen Griseplume",
     "niveau": 52,
     "classe": "Druide",
@@ -61,13 +68,6 @@
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 5
-  },
-  {
-    "nom": "Ashéliah Tournevent",
-    "niveau": 51,
-    "classe": "Guerrier",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 2
   },
   {
     "nom": "Smallx Orange",
@@ -126,6 +126,13 @@
     "rang": 5
   },
   {
+    "nom": "Grimnir Forgelumière",
+    "niveau": 39,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 2
+  },
+  {
     "nom": "Lucien Mounier",
     "niveau": 39,
     "classe": "Chasseur",
@@ -152,13 +159,6 @@
     "classe": "Paladin",
     "race": "Humain",
     "rang": 5
-  },
-  {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 38,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 2
   },
   {
     "nom": "Thran Quillou",

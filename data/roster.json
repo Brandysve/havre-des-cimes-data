@@ -108,7 +108,7 @@
         },
         "name": "Ashéliah",
         "id": 629165,
-        "level": 51,
+        "level": 52,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -332,7 +332,7 @@
         },
         "name": "Grimnir",
         "id": 2192982,
-        "level": 38,
+        "level": 39,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -612,7 +612,7 @@
         },
         "name": "Nori",
         "id": 6662814,
-        "level": 54,
+        "level": 55,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
