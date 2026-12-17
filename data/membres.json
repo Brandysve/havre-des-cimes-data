@@ -1,7 +1,7 @@
 [
   {
     "nom": "Isy Zakary",
-    "niveau": 59,
+    "niveau": 60,
     "classe": "Voleur",
     "race": "Elfe de la nuit",
     "rang": 5
@@ -56,18 +56,18 @@
     "rang": 5
   },
   {
+    "nom": "Ashéliah Tournevent",
+    "niveau": 51,
+    "classe": "Guerrier",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 2
+  },
+  {
     "nom": "Töld Askarian",
     "niveau": 51,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 5
-  },
-  {
-    "nom": "Ashéliah Tournevent",
-    "niveau": 50,
-    "classe": "Guerrier",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 2
   },
   {
     "nom": "Smallx Orange",
@@ -105,6 +105,13 @@
     "rang": 5
   },
   {
+    "nom": "Déaril Ombreciel",
+    "niveau": 40,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Dadoo Raubairix",
     "niveau": 40,
     "classe": "Voleur",
@@ -112,10 +119,17 @@
     "rang": 5
   },
   {
-    "nom": "Déaril Ombreciel",
+    "nom": "Lyséa Moonwhisper",
+    "niveau": 40,
+    "classe": "Mage",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
+    "nom": "Lucien Mounier",
     "niveau": 39,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
+    "classe": "Chasseur",
+    "race": "Nain",
     "rang": 5
   },
   {
@@ -123,13 +137,6 @@
     "niveau": 39,
     "classe": "Guerrier",
     "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Lyséa Moonwhisper",
-    "niveau": 39,
-    "classe": "Mage",
-    "race": "Humain",
     "rang": 5
   },
   {
@@ -145,13 +152,6 @@
     "classe": "Paladin",
     "race": "Nain",
     "rang": 2
-  },
-  {
-    "nom": "Lucien Mounier",
-    "niveau": 38,
-    "classe": "Chasseur",
-    "race": "Nain",
-    "rang": 5
   },
   {
     "nom": "Morgane Sheireen",
@@ -218,7 +218,7 @@
   },
   {
     "nom": "Copélia Bennington",
-    "niveau": 25,
+    "niveau": 26,
     "classe": "Prêtre",
     "race": "Humain",
     "rang": 5
