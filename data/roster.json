@@ -752,7 +752,7 @@
         },
         "name": "Filz",
         "id": 9417033,
-        "level": 53,
+        "level": 54,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -1256,7 +1256,7 @@
         },
         "name": "Töld",
         "id": 70413690,
-        "level": 51,
+        "level": 52,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1564,7 +1564,7 @@
         },
         "name": "Cléa",
         "id": 194374782,
-        "level": 25,
+        "level": 26,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"

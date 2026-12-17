@@ -28,6 +28,13 @@
     "rang": 2
   },
   {
+    "nom": "Filz Courtemeche",
+    "niveau": 54,
+    "classe": "Guerrier",
+    "race": "Gnome",
+    "rang": 2
+  },
+  {
     "nom": "Thorgan Hautecime",
     "niveau": 53,
     "classe": "Chaman",
@@ -42,14 +49,14 @@
     "rang": 5
   },
   {
-    "nom": "Filz Courtemeche",
-    "niveau": 53,
-    "classe": "Guerrier",
-    "race": "Gnome",
-    "rang": 2
+    "nom": "Adawen Griseplume",
+    "niveau": 52,
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
+    "rang": 5
   },
   {
-    "nom": "Adawen Griseplume",
+    "nom": "Töld Askarian",
     "niveau": 52,
     "classe": "Druide",
     "race": "Elfe de la nuit",
@@ -61,13 +68,6 @@
     "classe": "Guerrier",
     "race": "Éolide de l’Ordre suprême",
     "rang": 2
-  },
-  {
-    "nom": "Töld Askarian",
-    "niveau": 51,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 5
   },
   {
     "nom": "Smallx Orange",
@@ -225,7 +225,7 @@
   },
   {
     "nom": "Cléa Molèttes",
-    "niveau": 25,
+    "niveau": 26,
     "classe": "Mage",
     "race": "Gnome",
     "rang": 5
