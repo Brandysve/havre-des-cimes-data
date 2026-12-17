@@ -248,7 +248,7 @@
         },
         "name": "Bree",
         "id": 1386104,
-        "level": 36,
+        "level": 37,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -612,7 +612,7 @@
         },
         "name": "Nori",
         "id": 6662814,
-        "level": 53,
+        "level": 54,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -668,7 +668,7 @@
         },
         "name": "Zeev",
         "id": 6759667,
-        "level": 52,
+        "level": 53,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-eu"
@@ -1396,7 +1396,7 @@
         },
         "name": "Morgane",
         "id": 131855493,
-        "level": 38,
+        "level": 39,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1424,7 +1424,7 @@
         },
         "name": "Thran",
         "id": 134539796,
-        "level": 37,
+        "level": 38,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"

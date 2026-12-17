@@ -21,6 +21,13 @@
     "rang": 5
   },
   {
+    "nom": "Nori Valroc",
+    "niveau": 54,
+    "classe": "Prêtre",
+    "race": "Nain",
+    "rang": 2
+  },
+  {
     "nom": "Thorgan Hautecime",
     "niveau": 53,
     "classe": "Chaman",
@@ -28,11 +35,11 @@
     "rang": 0
   },
   {
-    "nom": "Nori Valroc",
+    "nom": "Zeev Mizet",
     "niveau": 53,
-    "classe": "Prêtre",
-    "race": "Nain",
-    "rang": 2
+    "classe": "Démoniste",
+    "race": "Humain",
+    "rang": 5
   },
   {
     "nom": "Filz Courtemeche",
@@ -46,13 +53,6 @@
     "niveau": 52,
     "classe": "Druide",
     "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
-    "nom": "Zeev Mizet",
-    "niveau": 52,
-    "classe": "Démoniste",
-    "race": "Humain",
     "rang": 5
   },
   {
@@ -140,6 +140,13 @@
     "rang": 5
   },
   {
+    "nom": "Morgane Sheireen",
+    "niveau": 39,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Uriel Lightofgod",
     "niveau": 38,
     "classe": "Paladin",
@@ -154,22 +161,15 @@
     "rang": 2
   },
   {
-    "nom": "Morgane Sheireen",
+    "nom": "Thran Quillou",
     "niveau": 38,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
-    "nom": "Thran Quillou",
-    "niveau": 37,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
     "nom": "Bree Anna",
-    "niveau": 36,
+    "niveau": 37,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
