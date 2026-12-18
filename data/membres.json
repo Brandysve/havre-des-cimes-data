@@ -8,7 +8,7 @@
   },
   {
     "nom": "Chibi Iceberry",
-    "niveau": 57,
+    "niveau": 58,
     "classe": "Mage",
     "race": "Gnome",
     "rang": 5
@@ -22,10 +22,24 @@
   },
   {
     "nom": "Nori Valroc",
-    "niveau": 55,
+    "niveau": 56,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 2
+  },
+  {
+    "nom": "Ashéliah Tournevent",
+    "niveau": 54,
+    "classe": "Guerrier",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 2
+  },
+  {
+    "nom": "Adawen Griseplume",
+    "niveau": 54,
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
+    "rang": 5
   },
   {
     "nom": "Zeev Mizet",
@@ -49,22 +63,8 @@
     "rang": 0
   },
   {
-    "nom": "Ashéliah Tournevent",
-    "niveau": 52,
-    "classe": "Guerrier",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 2
-  },
-  {
-    "nom": "Adawen Griseplume",
-    "niveau": 52,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
     "nom": "Töld Askarian",
-    "niveau": 52,
+    "niveau": 53,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 5
@@ -92,8 +92,15 @@
   },
   {
     "nom": "Edric Boiserrant",
-    "niveau": 44,
+    "niveau": 45,
     "classe": "Chasseur",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
+    "nom": "Lyséa Moonwhisper",
+    "niveau": 42,
+    "classe": "Mage",
     "race": "Humain",
     "rang": 5
   },
@@ -119,10 +126,10 @@
     "rang": 5
   },
   {
-    "nom": "Lyséa Moonwhisper",
+    "nom": "Morgane Sheireen",
     "niveau": 40,
-    "classe": "Mage",
-    "race": "Humain",
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -144,13 +151,6 @@
     "niveau": 39,
     "classe": "Guerrier",
     "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Morgane Sheireen",
-    "niveau": 39,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -196,18 +196,18 @@
     "rang": 5
   },
   {
+    "nom": "Poilofiona Lhirsute",
+    "niveau": 31,
+    "classe": "Voleur",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Brume Sylveronce",
     "niveau": 30,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 1
-  },
-  {
-    "nom": "Poilofiona Lhirsute",
-    "niveau": 30,
-    "classe": "Voleur",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
   },
   {
     "nom": "Rikku Pavupapri",
