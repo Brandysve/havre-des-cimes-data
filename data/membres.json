@@ -15,7 +15,7 @@
   },
   {
     "nom": "Damien Pendragon",
-    "niveau": 55,
+    "niveau": 56,
     "classe": "Chasseur",
     "race": "Elfe de la nuit",
     "rang": 5
@@ -26,6 +26,13 @@
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 2
+  },
+  {
+    "nom": "Zeev Mizet",
+    "niveau": 54,
+    "classe": "Démoniste",
+    "race": "Humain",
+    "rang": 5
   },
   {
     "nom": "Filz Courtemeche",
@@ -40,13 +47,6 @@
     "classe": "Chaman",
     "race": "Nain",
     "rang": 0
-  },
-  {
-    "nom": "Zeev Mizet",
-    "niveau": 53,
-    "classe": "Démoniste",
-    "race": "Humain",
-    "rang": 5
   },
   {
     "nom": "Ashéliah Tournevent",
@@ -175,17 +175,17 @@
     "rang": 5
   },
   {
+    "nom": "Brynhilde Briseboulon",
+    "niveau": 35,
+    "classe": "Guerrier",
+    "race": "Gnome",
+    "rang": 5
+  },
+  {
     "nom": "Eloria Firefly",
     "niveau": 34,
     "classe": "Prêtre",
     "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
-    "nom": "Brynhilde Briseboulon",
-    "niveau": 34,
-    "classe": "Guerrier",
-    "race": "Gnome",
     "rang": 5
   },
   {
