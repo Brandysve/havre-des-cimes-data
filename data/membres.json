@@ -29,17 +29,24 @@
   },
   {
     "nom": "Filz Courtemeche",
-    "niveau": 55,
+    "niveau": 56,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 2
   },
   {
     "nom": "Ashéliah Tournevent",
-    "niveau": 54,
+    "niveau": 55,
     "classe": "Guerrier",
     "race": "Éolide de l’Ordre suprême",
     "rang": 2
+  },
+  {
+    "nom": "Töld Askarian",
+    "niveau": 55,
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
+    "rang": 5
   },
   {
     "nom": "Adawen Griseplume",
@@ -61,13 +68,6 @@
     "classe": "Chaman",
     "race": "Nain",
     "rang": 0
-  },
-  {
-    "nom": "Töld Askarian",
-    "niveau": 53,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 5
   },
   {
     "nom": "Smallx Orange",
@@ -105,6 +105,13 @@
     "rang": 5
   },
   {
+    "nom": "Grimnir Forgelumière",
+    "niveau": 40,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 2
+  },
+  {
     "nom": "Légende Vivante",
     "niveau": 40,
     "classe": "Druide",
@@ -116,6 +123,13 @@
     "niveau": 40,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
+    "nom": "Gustave Mounier",
+    "niveau": 40,
+    "classe": "Guerrier",
+    "race": "Nain",
     "rang": 5
   },
   {
@@ -133,23 +147,9 @@
     "rang": 5
   },
   {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 39,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 2
-  },
-  {
     "nom": "Lucien Mounier",
     "niveau": 39,
     "classe": "Chasseur",
-    "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Gustave Mounier",
-    "niveau": 39,
-    "classe": "Guerrier",
     "race": "Nain",
     "rang": 5
   },
@@ -189,18 +189,18 @@
     "rang": 5
   },
   {
+    "nom": "Poilofiona Lhirsute",
+    "niveau": 32,
+    "classe": "Voleur",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Lunéthar Sombrenuit",
     "niveau": 32,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
-  },
-  {
-    "nom": "Poilofiona Lhirsute",
-    "niveau": 31,
-    "classe": "Voleur",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
   },
   {
     "nom": "Brume Sylveronce",
