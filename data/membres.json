@@ -14,6 +14,13 @@
     "rang": 5
   },
   {
+    "nom": "Nori Valroc",
+    "niveau": 57,
+    "classe": "Prêtre",
+    "race": "Nain",
+    "rang": 2
+  },
+  {
     "nom": "Damien Pendragon",
     "niveau": 56,
     "classe": "Chasseur",
@@ -21,10 +28,10 @@
     "rang": 5
   },
   {
-    "nom": "Nori Valroc",
-    "niveau": 56,
-    "classe": "Prêtre",
-    "race": "Nain",
+    "nom": "Filz Courtemeche",
+    "niveau": 55,
+    "classe": "Guerrier",
+    "race": "Gnome",
     "rang": 2
   },
   {
@@ -47,13 +54,6 @@
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 5
-  },
-  {
-    "nom": "Filz Courtemeche",
-    "niveau": 54,
-    "classe": "Guerrier",
-    "race": "Gnome",
-    "rang": 2
   },
   {
     "nom": "Thorgan Hautecime",
@@ -154,17 +154,17 @@
     "rang": 5
   },
   {
+    "nom": "Thran Quillou",
+    "niveau": 39,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Uriel Lightofgod",
     "niveau": 38,
     "classe": "Paladin",
     "race": "Humain",
-    "rang": 5
-  },
-  {
-    "nom": "Thran Quillou",
-    "niveau": 38,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
