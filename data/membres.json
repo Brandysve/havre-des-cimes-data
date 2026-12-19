@@ -8,7 +8,7 @@
   },
   {
     "nom": "Chibi Iceberry",
-    "niveau": 58,
+    "niveau": 59,
     "classe": "Mage",
     "race": "Gnome",
     "rang": 5
@@ -42,6 +42,13 @@
     "rang": 2
   },
   {
+    "nom": "Zeev Mizet",
+    "niveau": 55,
+    "classe": "Démoniste",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
     "nom": "Töld Askarian",
     "niveau": 55,
     "classe": "Druide",
@@ -56,18 +63,18 @@
     "rang": 5
   },
   {
-    "nom": "Zeev Mizet",
-    "niveau": 54,
-    "classe": "Démoniste",
-    "race": "Humain",
-    "rang": 5
-  },
-  {
     "nom": "Thorgan Hautecime",
     "niveau": 53,
     "classe": "Chaman",
     "race": "Nain",
     "rang": 0
+  },
+  {
+    "nom": "Étoile Filante",
+    "niveau": 51,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
   },
   {
     "nom": "Smallx Orange",
@@ -77,15 +84,8 @@
     "rang": 5
   },
   {
-    "nom": "Étoile Filante",
-    "niveau": 50,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
-  },
-  {
     "nom": "Bambam Bighelow",
-    "niveau": 49,
+    "niveau": 50,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 5
@@ -105,6 +105,20 @@
     "rang": 5
   },
   {
+    "nom": "Déaril Ombreciel",
+    "niveau": 41,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
+    "nom": "Morgane Sheireen",
+    "niveau": 41,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Grimnir Forgelumière",
     "niveau": 40,
     "classe": "Paladin",
@@ -113,13 +127,6 @@
   },
   {
     "nom": "Légende Vivante",
-    "niveau": 40,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Déaril Ombreciel",
     "niveau": 40,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
@@ -137,13 +144,6 @@
     "niveau": 40,
     "classe": "Voleur",
     "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
-    "nom": "Morgane Sheireen",
-    "niveau": 40,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -176,7 +176,7 @@
   },
   {
     "nom": "Brynhilde Briseboulon",
-    "niveau": 35,
+    "niveau": 36,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 5

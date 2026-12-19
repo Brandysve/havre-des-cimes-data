@@ -360,7 +360,7 @@
         },
         "name": "Étoile",
         "id": 2251271,
-        "level": 50,
+        "level": 51,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -472,7 +472,7 @@
         },
         "name": "Déaril",
         "id": 3025569,
-        "level": 40,
+        "level": 41,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -528,7 +528,7 @@
         },
         "name": "Chibi",
         "id": 3207260,
-        "level": 58,
+        "level": 59,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -668,7 +668,7 @@
         },
         "name": "Zeev",
         "id": 6759667,
-        "level": 54,
+        "level": 55,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-eu"
@@ -724,7 +724,7 @@
         },
         "name": "Bambam",
         "id": 8904741,
-        "level": 49,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -1088,7 +1088,7 @@
         },
         "name": "Brynhilde",
         "id": 32359735,
-        "level": 35,
+        "level": 36,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -1396,7 +1396,7 @@
         },
         "name": "Morgane",
         "id": 131855493,
-        "level": 40,
+        "level": 41,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
