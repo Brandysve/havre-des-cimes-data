@@ -245,18 +245,18 @@
     "rang": 6
   },
   {
+    "nom": "Durgan Cimesauvage",
+    "niveau": 21,
+    "classe": "Chasseur",
+    "race": "Nain",
+    "rang": 1
+  },
+  {
     "nom": "Cleo Aubeclair",
     "niveau": 20,
     "classe": "Paladin",
     "race": "Humain",
     "rang": 5
-  },
-  {
-    "nom": "Durgan Cimesauvage",
-    "niveau": 20,
-    "classe": "Chasseur",
-    "race": "Nain",
-    "rang": 1
   },
   {
     "nom": "Dofri Hautecime",

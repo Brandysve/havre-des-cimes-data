@@ -1004,7 +1004,7 @@
         },
         "name": "Durgan",
         "id": 15548340,
-        "level": 20,
+        "level": 21,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
