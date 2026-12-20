@@ -15,7 +15,7 @@
   },
   {
     "nom": "Nori Valroc",
-    "niveau": 58,
+    "niveau": 59,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 2
@@ -77,16 +77,16 @@
     "rang": 6
   },
   {
-    "nom": "Smallx Orange",
-    "niveau": 50,
-    "classe": "Prêtre",
+    "nom": "Bambam Bighelow",
+    "niveau": 51,
+    "classe": "Paladin",
     "race": "Nain",
     "rang": 5
   },
   {
-    "nom": "Bambam Bighelow",
+    "nom": "Smallx Orange",
     "niveau": 50,
-    "classe": "Paladin",
+    "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
   },
@@ -99,7 +99,7 @@
   },
   {
     "nom": "Lyséa Moonwhisper",
-    "niveau": 43,
+    "niveau": 44,
     "classe": "Mage",
     "race": "Humain",
     "rang": 5
@@ -147,17 +147,17 @@
     "rang": 5
   },
   {
+    "nom": "Thran Quillou",
+    "niveau": 40,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Lucien Mounier",
     "niveau": 39,
     "classe": "Chasseur",
     "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Thran Quillou",
-    "niveau": 39,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -190,7 +190,7 @@
   },
   {
     "nom": "Poilofiona Lhirsute",
-    "niveau": 33,
+    "niveau": 34,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6

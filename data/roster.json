@@ -612,7 +612,7 @@
         },
         "name": "Nori",
         "id": 6662814,
-        "level": 58,
+        "level": 59,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -724,7 +724,7 @@
         },
         "name": "Bambam",
         "id": 8904741,
-        "level": 50,
+        "level": 51,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -892,7 +892,7 @@
         },
         "name": "Poilofiona",
         "id": 13023730,
-        "level": 33,
+        "level": 34,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1368,7 +1368,7 @@
         },
         "name": "Lyséa",
         "id": 130721035,
-        "level": 43,
+        "level": 44,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1424,7 +1424,7 @@
         },
         "name": "Thran",
         "id": 134539796,
-        "level": 39,
+        "level": 40,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
