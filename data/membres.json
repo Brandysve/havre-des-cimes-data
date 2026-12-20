@@ -36,14 +36,14 @@
   },
   {
     "nom": "Ashéliah Tournevent",
-    "niveau": 55,
+    "niveau": 56,
     "classe": "Guerrier",
     "race": "Éolide de l’Ordre suprême",
     "rang": 2
   },
   {
     "nom": "Zeev Mizet",
-    "niveau": 55,
+    "niveau": 56,
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 5
@@ -64,14 +64,14 @@
   },
   {
     "nom": "Thorgan Hautecime",
-    "niveau": 53,
+    "niveau": 54,
     "classe": "Chaman",
     "race": "Nain",
     "rang": 0
   },
   {
     "nom": "Étoile Filante",
-    "niveau": 52,
+    "niveau": 53,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
@@ -105,14 +105,14 @@
     "rang": 5
   },
   {
-    "nom": "Déaril Ombreciel",
-    "niveau": 41,
+    "nom": "Morgane Sheireen",
+    "niveau": 42,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
-    "nom": "Morgane Sheireen",
+    "nom": "Déaril Ombreciel",
     "niveau": 41,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
@@ -183,7 +183,7 @@
   },
   {
     "nom": "Eloria Firefly",
-    "niveau": 34,
+    "niveau": 35,
     "classe": "Prêtre",
     "race": "Elfe de la nuit",
     "rang": 5
