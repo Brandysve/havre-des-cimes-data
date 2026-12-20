@@ -15,21 +15,21 @@
   },
   {
     "nom": "Nori Valroc",
-    "niveau": 57,
+    "niveau": 58,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 2
   },
   {
     "nom": "Damien Pendragon",
-    "niveau": 56,
+    "niveau": 57,
     "classe": "Chasseur",
     "race": "Elfe de la nuit",
     "rang": 5
   },
   {
     "nom": "Filz Courtemeche",
-    "niveau": 56,
+    "niveau": 57,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 2
@@ -71,7 +71,7 @@
   },
   {
     "nom": "Étoile Filante",
-    "niveau": 51,
+    "niveau": 52,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
@@ -92,14 +92,14 @@
   },
   {
     "nom": "Edric Boiserrant",
-    "niveau": 45,
+    "niveau": 46,
     "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
   },
   {
     "nom": "Lyséa Moonwhisper",
-    "niveau": 42,
+    "niveau": 43,
     "classe": "Mage",
     "race": "Humain",
     "rang": 5
@@ -169,7 +169,7 @@
   },
   {
     "nom": "Bree Anna",
-    "niveau": 37,
+    "niveau": 38,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
@@ -190,7 +190,7 @@
   },
   {
     "nom": "Poilofiona Lhirsute",
-    "niveau": 32,
+    "niveau": 33,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
