@@ -1,16 +1,16 @@
 [
   {
+    "nom": "Chibi Iceberry",
+    "niveau": 60,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 5
+  },
+  {
     "nom": "Isy Zakary",
     "niveau": 60,
     "classe": "Voleur",
     "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
-    "nom": "Chibi Iceberry",
-    "niveau": 59,
-    "classe": "Mage",
-    "race": "Gnome",
     "rang": 5
   },
   {
@@ -22,14 +22,14 @@
   },
   {
     "nom": "Damien Pendragon",
-    "niveau": 57,
+    "niveau": 58,
     "classe": "Chasseur",
     "race": "Elfe de la nuit",
     "rang": 5
   },
   {
     "nom": "Filz Courtemeche",
-    "niveau": 57,
+    "niveau": 58,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 2
@@ -47,6 +47,13 @@
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 5
+  },
+  {
+    "nom": "Étoile Filante",
+    "niveau": 55,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
   },
   {
     "nom": "Töld Askarian",
@@ -70,15 +77,8 @@
     "rang": 0
   },
   {
-    "nom": "Étoile Filante",
-    "niveau": 53,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
-  },
-  {
     "nom": "Bambam Bighelow",
-    "niveau": 51,
+    "niveau": 52,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 5
@@ -99,7 +99,7 @@
   },
   {
     "nom": "Lyséa Moonwhisper",
-    "niveau": 44,
+    "niveau": 45,
     "classe": "Mage",
     "race": "Humain",
     "rang": 5
@@ -154,6 +154,13 @@
     "rang": 5
   },
   {
+    "nom": "Bree Anna",
+    "niveau": 39,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Lucien Mounier",
     "niveau": 39,
     "classe": "Chasseur",
@@ -165,13 +172,6 @@
     "niveau": 38,
     "classe": "Paladin",
     "race": "Humain",
-    "rang": 5
-  },
-  {
-    "nom": "Bree Anna",
-    "niveau": 38,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
