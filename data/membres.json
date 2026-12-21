@@ -42,18 +42,18 @@
     "rang": 2
   },
   {
+    "nom": "Étoile Filante",
+    "niveau": 56,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Zeev Mizet",
     "niveau": 56,
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 5
-  },
-  {
-    "nom": "Étoile Filante",
-    "niveau": 55,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
   },
   {
     "nom": "Töld Askarian",
@@ -112,18 +112,18 @@
     "rang": 5
   },
   {
+    "nom": "Grimnir Forgelumière",
+    "niveau": 41,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 2
+  },
+  {
     "nom": "Déaril Ombreciel",
     "niveau": 41,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
-  },
-  {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 40,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 2
   },
   {
     "nom": "Légende Vivante",

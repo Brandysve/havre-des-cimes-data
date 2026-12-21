@@ -332,7 +332,7 @@
         },
         "name": "Grimnir",
         "id": 2192982,
-        "level": 40,
+        "level": 41,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -360,7 +360,7 @@
         },
         "name": "Étoile",
         "id": 2251271,
-        "level": 55,
+        "level": 56,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
