@@ -7,18 +7,18 @@
     "rang": 5
   },
   {
+    "nom": "Nori Valroc",
+    "niveau": 60,
+    "classe": "Prêtre",
+    "race": "Nain",
+    "rang": 2
+  },
+  {
     "nom": "Isy Zakary",
     "niveau": 60,
     "classe": "Voleur",
     "race": "Elfe de la nuit",
     "rang": 5
-  },
-  {
-    "nom": "Nori Valroc",
-    "niveau": 59,
-    "classe": "Prêtre",
-    "race": "Nain",
-    "rang": 2
   },
   {
     "nom": "Damien Pendragon",
@@ -36,28 +36,28 @@
   },
   {
     "nom": "Ashéliah Tournevent",
-    "niveau": 56,
+    "niveau": 57,
     "classe": "Guerrier",
     "race": "Éolide de l’Ordre suprême",
     "rang": 2
   },
   {
     "nom": "Étoile Filante",
-    "niveau": 56,
+    "niveau": 57,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
   },
   {
     "nom": "Zeev Mizet",
-    "niveau": 56,
+    "niveau": 57,
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 5
   },
   {
     "nom": "Töld Askarian",
-    "niveau": 55,
+    "niveau": 56,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 5
@@ -78,14 +78,14 @@
   },
   {
     "nom": "Bambam Bighelow",
-    "niveau": 52,
+    "niveau": 53,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 5
   },
   {
     "nom": "Smallx Orange",
-    "niveau": 50,
+    "niveau": 51,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
@@ -99,9 +99,16 @@
   },
   {
     "nom": "Lyséa Moonwhisper",
-    "niveau": 45,
+    "niveau": 46,
     "classe": "Mage",
     "race": "Humain",
+    "rang": 5
+  },
+  {
+    "nom": "Déaril Ombreciel",
+    "niveau": 42,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -119,10 +126,10 @@
     "rang": 2
   },
   {
-    "nom": "Déaril Ombreciel",
+    "nom": "Gustave Mounier",
     "niveau": 41,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
+    "classe": "Guerrier",
+    "race": "Nain",
     "rang": 5
   },
   {
@@ -133,9 +140,9 @@
     "rang": 5
   },
   {
-    "nom": "Gustave Mounier",
+    "nom": "Lucien Mounier",
     "niveau": 40,
-    "classe": "Guerrier",
+    "classe": "Chasseur",
     "race": "Nain",
     "rang": 5
   },
@@ -154,24 +161,17 @@
     "rang": 5
   },
   {
+    "nom": "Uriel Lightofgod",
+    "niveau": 39,
+    "classe": "Paladin",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
     "nom": "Bree Anna",
     "niveau": 39,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Lucien Mounier",
-    "niveau": 39,
-    "classe": "Chasseur",
-    "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Uriel Lightofgod",
-    "niveau": 38,
-    "classe": "Paladin",
-    "race": "Humain",
     "rang": 5
   },
   {
@@ -204,7 +204,7 @@
   },
   {
     "nom": "Brume Sylveronce",
-    "niveau": 30,
+    "niveau": 31,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 1
