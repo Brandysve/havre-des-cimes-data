@@ -1,5 +1,12 @@
 [
   {
+    "nom": "Ashéliah Tournevent",
+    "niveau": 60,
+    "classe": "Guerrier",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 2
+  },
+  {
     "nom": "Chibi Iceberry",
     "niveau": 60,
     "classe": "Mage",
@@ -28,6 +35,13 @@
     "rang": 6
   },
   {
+    "nom": "Filz Courtemeche",
+    "niveau": 59,
+    "classe": "Guerrier",
+    "race": "Gnome",
+    "rang": 2
+  },
+  {
     "nom": "Damien Pendragon",
     "niveau": 58,
     "classe": "Chasseur",
@@ -35,18 +49,11 @@
     "rang": 5
   },
   {
-    "nom": "Filz Courtemeche",
+    "nom": "Töld Askarian",
     "niveau": 58,
-    "classe": "Guerrier",
-    "race": "Gnome",
-    "rang": 2
-  },
-  {
-    "nom": "Ashéliah Tournevent",
-    "niveau": 57,
-    "classe": "Guerrier",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 2
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
+    "rang": 5
   },
   {
     "nom": "Zeev Mizet",
@@ -56,11 +63,11 @@
     "rang": 5
   },
   {
-    "nom": "Töld Askarian",
-    "niveau": 56,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 5
+    "nom": "Thorgan Hautecime",
+    "niveau": 55,
+    "classe": "Chaman",
+    "race": "Nain",
+    "rang": 0
   },
   {
     "nom": "Adawen Griseplume",
@@ -68,13 +75,6 @@
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 5
-  },
-  {
-    "nom": "Thorgan Hautecime",
-    "niveau": 54,
-    "classe": "Chaman",
-    "race": "Nain",
-    "rang": 0
   },
   {
     "nom": "Bambam Bighelow",
@@ -85,7 +85,7 @@
   },
   {
     "nom": "Smallx Orange",
-    "niveau": 51,
+    "niveau": 52,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
@@ -126,6 +126,13 @@
     "rang": 2
   },
   {
+    "nom": "Lucien Mounier",
+    "niveau": 41,
+    "classe": "Chasseur",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Gustave Mounier",
     "niveau": 41,
     "classe": "Guerrier",
@@ -137,13 +144,6 @@
     "niveau": 40,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Lucien Mounier",
-    "niveau": 40,
-    "classe": "Chasseur",
-    "race": "Nain",
     "rang": 5
   },
   {
@@ -211,7 +211,7 @@
   },
   {
     "nom": "Rikku Pavupapri",
-    "niveau": 30,
+    "niveau": 31,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
