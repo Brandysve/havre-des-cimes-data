@@ -21,6 +21,13 @@
     "rang": 5
   },
   {
+    "nom": "Étoile Filante",
+    "niveau": 59,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Damien Pendragon",
     "niveau": 58,
     "classe": "Chasseur",
@@ -40,13 +47,6 @@
     "classe": "Guerrier",
     "race": "Éolide de l’Ordre suprême",
     "rang": 2
-  },
-  {
-    "nom": "Étoile Filante",
-    "niveau": 57,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
   },
   {
     "nom": "Zeev Mizet",

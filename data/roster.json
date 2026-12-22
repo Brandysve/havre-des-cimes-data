@@ -360,7 +360,7 @@
         },
         "name": "Étoile",
         "id": 2251271,
-        "level": 57,
+        "level": 59,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
