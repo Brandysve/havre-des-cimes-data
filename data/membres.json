@@ -28,6 +28,13 @@
     "rang": 2
   },
   {
+    "nom": "Filz Courtemeche",
+    "niveau": 60,
+    "classe": "Guerrier",
+    "race": "Gnome",
+    "rang": 2
+  },
+  {
     "nom": "Isy Zakary",
     "niveau": 60,
     "classe": "Voleur",
@@ -35,17 +42,17 @@
     "rang": 5
   },
   {
-    "nom": "Filz Courtemeche",
-    "niveau": 59,
-    "classe": "Guerrier",
-    "race": "Gnome",
-    "rang": 2
-  },
-  {
     "nom": "Damien Pendragon",
-    "niveau": 58,
+    "niveau": 59,
     "classe": "Chasseur",
     "race": "Elfe de la nuit",
+    "rang": 5
+  },
+  {
+    "nom": "Zeev Mizet",
+    "niveau": 58,
+    "classe": "Démoniste",
+    "race": "Humain",
     "rang": 5
   },
   {
@@ -56,15 +63,8 @@
     "rang": 5
   },
   {
-    "nom": "Zeev Mizet",
-    "niveau": 57,
-    "classe": "Démoniste",
-    "race": "Humain",
-    "rang": 5
-  },
-  {
     "nom": "Thorgan Hautecime",
-    "niveau": 56,
+    "niveau": 57,
     "classe": "Chaman",
     "race": "Nain",
     "rang": 0
@@ -91,16 +91,16 @@
     "rang": 5
   },
   {
-    "nom": "Lyséa Moonwhisper",
+    "nom": "Edric Boiserrant",
     "niveau": 47,
-    "classe": "Mage",
+    "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
   },
   {
-    "nom": "Edric Boiserrant",
-    "niveau": 46,
-    "classe": "Chasseur",
+    "nom": "Lyséa Moonwhisper",
+    "niveau": 47,
+    "classe": "Mage",
     "race": "Humain",
     "rang": 5
   },
@@ -109,6 +109,13 @@
     "niveau": 42,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
+    "nom": "Gustave Mounier",
+    "niveau": 42,
+    "classe": "Guerrier",
+    "race": "Nain",
     "rang": 5
   },
   {
@@ -133,10 +140,10 @@
     "rang": 5
   },
   {
-    "nom": "Gustave Mounier",
-    "niveau": 41,
-    "classe": "Guerrier",
-    "race": "Nain",
+    "nom": "Uriel Lightofgod",
+    "niveau": 40,
+    "classe": "Paladin",
+    "race": "Humain",
     "rang": 5
   },
   {
@@ -158,13 +165,6 @@
     "niveau": 40,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Uriel Lightofgod",
-    "niveau": 39,
-    "classe": "Paladin",
-    "race": "Humain",
     "rang": 5
   },
   {
