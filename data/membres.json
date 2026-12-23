@@ -7,6 +7,13 @@
     "rang": 2
   },
   {
+    "nom": "Étoile Filante",
+    "niveau": 60,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Chibi Iceberry",
     "niveau": 60,
     "classe": "Mage",
@@ -26,13 +33,6 @@
     "classe": "Voleur",
     "race": "Elfe de la nuit",
     "rang": 5
-  },
-  {
-    "nom": "Étoile Filante",
-    "niveau": 59,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
   },
   {
     "nom": "Filz Courtemeche",
@@ -64,7 +64,7 @@
   },
   {
     "nom": "Thorgan Hautecime",
-    "niveau": 55,
+    "niveau": 56,
     "classe": "Chaman",
     "race": "Nain",
     "rang": 0
@@ -78,7 +78,7 @@
   },
   {
     "nom": "Bambam Bighelow",
-    "niveau": 53,
+    "niveau": 54,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 5
@@ -91,16 +91,16 @@
     "rang": 5
   },
   {
-    "nom": "Edric Boiserrant",
-    "niveau": 46,
-    "classe": "Chasseur",
+    "nom": "Lyséa Moonwhisper",
+    "niveau": 47,
+    "classe": "Mage",
     "race": "Humain",
     "rang": 5
   },
   {
-    "nom": "Lyséa Moonwhisper",
+    "nom": "Edric Boiserrant",
     "niveau": 46,
-    "classe": "Mage",
+    "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
   },
@@ -357,18 +357,18 @@
     "rang": 6
   },
   {
+    "nom": "Evelyne Defias",
+    "niveau": 8,
+    "classe": "Voleur",
+    "race": "Humain",
+    "rang": 3
+  },
+  {
     "nom": "Telma Askarian",
     "niveau": 8,
     "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
-  },
-  {
-    "nom": "Evelyne Defias",
-    "niveau": 7,
-    "classe": "Voleur",
-    "race": "Humain",
-    "rang": 3
   },
   {
     "nom": "Albert Hellstein",
@@ -418,5 +418,19 @@
     "classe": "Paladin",
     "race": "Humain",
     "rang": 6
+  },
+  {
+    "nom": "Francis Padbal",
+    "niveau": 1,
+    "classe": "Chasseur",
+    "race": "Nain",
+    "rang": 3
+  },
+  {
+    "nom": "Michelfe Trogneux",
+    "niveau": 1,
+    "classe": "Druide",
+    "race": "Elfe de la nuit",
+    "rang": 3
   }
 ]

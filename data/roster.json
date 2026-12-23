@@ -360,7 +360,7 @@
         },
         "name": "Étoile",
         "id": 2251271,
-        "level": 59,
+        "level": 60,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -584,7 +584,7 @@
         },
         "name": "Thorgan",
         "id": 4599576,
-        "level": 55,
+        "level": 56,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/7?namespace=static-1.60.1_70399-forever-eu"
@@ -724,7 +724,7 @@
         },
         "name": "Bambam",
         "id": 8904741,
-        "level": 53,
+        "level": 54,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -1368,7 +1368,7 @@
         },
         "name": "Lyséa",
         "id": 130721035,
-        "level": 46,
+        "level": 47,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1536,7 +1536,7 @@
         },
         "name": "Evelyne",
         "id": 189163076,
-        "level": 7,
+        "level": 8,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1696,6 +1696,62 @@
         "slug": "telma-askarian"
       },
       "rank": 6
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/francis-padbal?namespace=profile-forever-eu"
+        },
+        "name": "Francis",
+        "id": 196809749,
+        "level": 1,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 3
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/3?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 3
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Padbal",
+        "slug": "francis-padbal"
+      },
+      "rank": 3
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/michelfe-trogneux?namespace=profile-forever-eu"
+        },
+        "name": "Michelfe",
+        "id": 196828617,
+        "level": 1,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 11
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/4?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 4
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Trogneux",
+        "slug": "michelfe-trogneux"
+      },
+      "rank": 3
     }
   ]
 }
