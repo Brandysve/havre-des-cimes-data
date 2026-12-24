@@ -70,17 +70,17 @@
     "rang": 0
   },
   {
+    "nom": "Bambam Bighelow",
+    "niveau": 55,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Adawen Griseplume",
     "niveau": 54,
     "classe": "Druide",
     "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
-    "nom": "Bambam Bighelow",
-    "niveau": 54,
-    "classe": "Paladin",
-    "race": "Nain",
     "rang": 5
   },
   {

@@ -724,7 +724,7 @@
         },
         "name": "Bambam",
         "id": 8904741,
-        "level": 54,
+        "level": 55,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
