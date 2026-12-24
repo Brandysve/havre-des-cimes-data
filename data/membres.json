@@ -1,5 +1,12 @@
 [
   {
+    "nom": "Damien Pendragon",
+    "niveau": 60,
+    "classe": "Chasseur",
+    "race": "Elfe de la nuit",
+    "rang": 5
+  },
+  {
     "nom": "Ashéliah Tournevent",
     "niveau": 60,
     "classe": "Guerrier",
@@ -42,11 +49,11 @@
     "rang": 5
   },
   {
-    "nom": "Damien Pendragon",
+    "nom": "Thorgan Hautecime",
     "niveau": 59,
-    "classe": "Chasseur",
-    "race": "Elfe de la nuit",
-    "rang": 5
+    "classe": "Chaman",
+    "race": "Nain",
+    "rang": 0
   },
   {
     "nom": "Zeev Mizet",
@@ -61,13 +68,6 @@
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 5
-  },
-  {
-    "nom": "Thorgan Hautecime",
-    "niveau": 57,
-    "classe": "Chaman",
-    "race": "Nain",
-    "rang": 0
   },
   {
     "nom": "Bambam Bighelow",
@@ -92,7 +92,7 @@
   },
   {
     "nom": "Edric Boiserrant",
-    "niveau": 47,
+    "niveau": 48,
     "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
@@ -103,6 +103,13 @@
     "classe": "Mage",
     "race": "Humain",
     "rang": 5
+  },
+  {
+    "nom": "Grimnir Forgelumière",
+    "niveau": 42,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 2
   },
   {
     "nom": "Déaril Ombreciel",
@@ -126,13 +133,6 @@
     "rang": 5
   },
   {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 41,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 2
-  },
-  {
     "nom": "Lucien Mounier",
     "niveau": 41,
     "classe": "Chasseur",
@@ -144,6 +144,13 @@
     "niveau": 40,
     "classe": "Paladin",
     "race": "Humain",
+    "rang": 5
+  },
+  {
+    "nom": "Bree Anna",
+    "niveau": 40,
+    "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -168,15 +175,8 @@
     "rang": 5
   },
   {
-    "nom": "Bree Anna",
-    "niveau": 39,
-    "classe": "Mage",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
     "nom": "Brynhilde Briseboulon",
-    "niveau": 36,
+    "niveau": 37,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 5
@@ -190,7 +190,7 @@
   },
   {
     "nom": "Poilofiona Lhirsute",
-    "niveau": 34,
+    "niveau": 35,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
