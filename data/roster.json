@@ -304,7 +304,7 @@
         },
         "name": "Smallx",
         "id": 1931076,
-        "level": 52,
+        "level": 53,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -668,7 +668,7 @@
         },
         "name": "Zeev",
         "id": 6759667,
-        "level": 58,
+        "level": 59,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-eu"
@@ -892,7 +892,7 @@
         },
         "name": "Poilofiona",
         "id": 13023730,
-        "level": 35,
+        "level": 36,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1368,7 +1368,7 @@
         },
         "name": "Lyséa",
         "id": 130721035,
-        "level": 47,
+        "level": 48,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"

@@ -57,7 +57,7 @@
   },
   {
     "nom": "Zeev Mizet",
-    "niveau": 58,
+    "niveau": 59,
     "classe": "Démoniste",
     "race": "Humain",
     "rang": 5
@@ -85,7 +85,7 @@
   },
   {
     "nom": "Smallx Orange",
-    "niveau": 52,
+    "niveau": 53,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
@@ -99,7 +99,7 @@
   },
   {
     "nom": "Lyséa Moonwhisper",
-    "niveau": 47,
+    "niveau": 48,
     "classe": "Mage",
     "race": "Humain",
     "rang": 5
@@ -182,18 +182,18 @@
     "rang": 5
   },
   {
+    "nom": "Poilofiona Lhirsute",
+    "niveau": 36,
+    "classe": "Voleur",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Eloria Firefly",
     "niveau": 35,
     "classe": "Prêtre",
     "race": "Elfe de la nuit",
     "rang": 5
-  },
-  {
-    "nom": "Poilofiona Lhirsute",
-    "niveau": 35,
-    "classe": "Voleur",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
   },
   {
     "nom": "Lunéthar Sombrenuit",
