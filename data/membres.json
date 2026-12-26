@@ -28,6 +28,13 @@
     "rang": 5
   },
   {
+    "nom": "Thorgan Hautecime",
+    "niveau": 60,
+    "classe": "Chaman",
+    "race": "Nain",
+    "rang": 0
+  },
+  {
     "nom": "Nori Valroc",
     "niveau": 60,
     "classe": "Prêtre",
@@ -47,13 +54,6 @@
     "classe": "Voleur",
     "race": "Elfe de la nuit",
     "rang": 5
-  },
-  {
-    "nom": "Thorgan Hautecime",
-    "niveau": 59,
-    "classe": "Chaman",
-    "race": "Nain",
-    "rang": 0
   },
   {
     "nom": "Zeev Mizet",
@@ -77,17 +77,17 @@
     "rang": 5
   },
   {
+    "nom": "Smallx Orange",
+    "niveau": 54,
+    "classe": "Prêtre",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Adawen Griseplume",
     "niveau": 54,
     "classe": "Druide",
     "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
-    "nom": "Smallx Orange",
-    "niveau": 53,
-    "classe": "Prêtre",
-    "race": "Nain",
     "rang": 5
   },
   {
@@ -105,6 +105,13 @@
     "rang": 5
   },
   {
+    "nom": "Gustave Mounier",
+    "niveau": 43,
+    "classe": "Guerrier",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Grimnir Forgelumière",
     "niveau": 42,
     "classe": "Paladin",
@@ -116,13 +123,6 @@
     "niveau": 42,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Gustave Mounier",
-    "niveau": 42,
-    "classe": "Guerrier",
-    "race": "Nain",
     "rang": 5
   },
   {
@@ -218,7 +218,7 @@
   },
   {
     "nom": "Copélia Bennington",
-    "niveau": 26,
+    "niveau": 27,
     "classe": "Prêtre",
     "race": "Humain",
     "rang": 5
