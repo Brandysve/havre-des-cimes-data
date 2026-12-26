@@ -42,6 +42,13 @@
     "rang": 2
   },
   {
+    "nom": "Zeev Mizet",
+    "niveau": 60,
+    "classe": "Démoniste",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
     "nom": "Filz Courtemeche",
     "niveau": 60,
     "classe": "Guerrier",
@@ -56,13 +63,6 @@
     "rang": 5
   },
   {
-    "nom": "Zeev Mizet",
-    "niveau": 59,
-    "classe": "Démoniste",
-    "race": "Humain",
-    "rang": 5
-  },
-  {
     "nom": "Töld Askarian",
     "niveau": 58,
     "classe": "Druide",
@@ -71,7 +71,7 @@
   },
   {
     "nom": "Bambam Bighelow",
-    "niveau": 55,
+    "niveau": 56,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 5
@@ -92,14 +92,14 @@
   },
   {
     "nom": "Lyséa Moonwhisper",
-    "niveau": 49,
+    "niveau": 50,
     "classe": "Mage",
     "race": "Humain",
     "rang": 5
   },
   {
     "nom": "Edric Boiserrant",
-    "niveau": 48,
+    "niveau": 49,
     "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
@@ -133,17 +133,17 @@
     "rang": 5
   },
   {
+    "nom": "Uriel Lightofgod",
+    "niveau": 41,
+    "classe": "Paladin",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
     "nom": "Lucien Mounier",
     "niveau": 41,
     "classe": "Chasseur",
     "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Uriel Lightofgod",
-    "niveau": 40,
-    "classe": "Paladin",
-    "race": "Humain",
     "rang": 5
   },
   {
@@ -176,14 +176,14 @@
   },
   {
     "nom": "Brynhilde Briseboulon",
-    "niveau": 37,
+    "niveau": 38,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 5
   },
   {
     "nom": "Poilofiona Lhirsute",
-    "niveau": 36,
+    "niveau": 37,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
@@ -218,7 +218,7 @@
   },
   {
     "nom": "Copélia Bennington",
-    "niveau": 27,
+    "niveau": 28,
     "classe": "Prêtre",
     "race": "Humain",
     "rang": 5
