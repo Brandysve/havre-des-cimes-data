@@ -1368,7 +1368,7 @@
         },
         "name": "Lyséa",
         "id": 130721035,
-        "level": 48,
+        "level": 49,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
