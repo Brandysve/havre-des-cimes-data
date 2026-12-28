@@ -91,18 +91,18 @@
     "rang": 5
   },
   {
+    "nom": "Lyséa Moonwhisper",
+    "niveau": 51,
+    "classe": "Mage",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
     "nom": "Glandwarf Lebris",
     "niveau": 51,
     "classe": "Démoniste",
     "race": "Gnome",
     "rang": 7
-  },
-  {
-    "nom": "Lyséa Moonwhisper",
-    "niveau": 50,
-    "classe": "Mage",
-    "race": "Humain",
-    "rang": 5
   },
   {
     "nom": "Edric Boiserrant",
@@ -119,6 +119,13 @@
     "rang": 5
   },
   {
+    "nom": "Uriel Lightofgod",
+    "niveau": 43,
+    "classe": "Paladin",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
     "nom": "Grimnir Forgelumière",
     "niveau": 43,
     "classe": "Paladin",
@@ -126,24 +133,17 @@
     "rang": 2
   },
   {
+    "nom": "Déaril Ombreciel",
+    "niveau": 43,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Lucien Mounier",
     "niveau": 43,
     "classe": "Chasseur",
     "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Uriel Lightofgod",
-    "niveau": 42,
-    "classe": "Paladin",
-    "race": "Humain",
-    "rang": 5
-  },
-  {
-    "nom": "Déaril Ombreciel",
-    "niveau": 42,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -189,18 +189,18 @@
     "rang": 5
   },
   {
+    "nom": "Poilofiona Lhirsute",
+    "niveau": 38,
+    "classe": "Voleur",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Brynhilde Briseboulon",
     "niveau": 38,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 5
-  },
-  {
-    "nom": "Poilofiona Lhirsute",
-    "niveau": 37,
-    "classe": "Voleur",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
   },
   {
     "nom": "Eloria Firefly",
@@ -210,18 +210,18 @@
     "rang": 5
   },
   {
+    "nom": "Rikku Pavupapri",
+    "niveau": 33,
+    "classe": "Voleur",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
     "nom": "Lunéthar Sombrenuit",
     "niveau": 32,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
-  },
-  {
-    "nom": "Rikku Pavupapri",
-    "niveau": 32,
-    "classe": "Voleur",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
   },
   {
     "nom": "Brume Sylveronce",
@@ -322,18 +322,18 @@
     "rang": 7
   },
   {
+    "nom": "Balthimor Givrerune",
+    "niveau": 13,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 1
+  },
+  {
     "nom": "Dana Boismoussu",
     "niveau": 13,
     "classe": "Guerrier",
     "race": "Humain",
     "rang": 5
-  },
-  {
-    "nom": "Balthimor Givrerune",
-    "niveau": 12,
-    "classe": "Mage",
-    "race": "Gnome",
-    "rang": 1
   },
   {
     "nom": "Tighlia Tournevent",
