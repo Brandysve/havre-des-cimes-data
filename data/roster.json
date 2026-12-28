@@ -80,7 +80,7 @@
         },
         "name": "Uriel",
         "id": 581984,
-        "level": 43,
+        "level": 44,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -248,7 +248,7 @@
         },
         "name": "Bree",
         "id": 1386104,
-        "level": 40,
+        "level": 41,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -304,7 +304,7 @@
         },
         "name": "Smallx",
         "id": 1931076,
-        "level": 54,
+        "level": 55,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -332,7 +332,7 @@
         },
         "name": "Grimnir",
         "id": 2192982,
-        "level": 43,
+        "level": 44,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -440,6 +440,34 @@
     {
       "character": {
         "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/mo%C3%AFra-thanos?namespace=profile-forever-eu"
+        },
+        "name": "Moïra",
+        "id": 2509619,
+        "level": 44,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 8
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/1?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 1
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Thanos",
+        "slug": "moïra-thanos"
+      },
+      "rank": 7
+    },
+    {
+      "character": {
+        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/adawen-griseplume?namespace=profile-forever-eu"
         },
         "name": "Adawen",
@@ -472,7 +500,7 @@
         },
         "name": "Déaril",
         "id": 3025569,
-        "level": 43,
+        "level": 44,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -548,6 +576,34 @@
         "slug": "chibi-iceberry"
       },
       "rank": 5
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/quebec-mdi?namespace=profile-forever-eu"
+        },
+        "name": "Quebec",
+        "id": 3285448,
+        "level": 32,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 8
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Mdi",
+        "slug": "quebec-mdi"
+      },
+      "rank": 7
     },
     {
       "character": {
@@ -832,11 +888,39 @@
     {
       "character": {
         "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/glandwarf-lebris?namespace=profile-forever-eu"
+        },
+        "name": "Glandwarf",
+        "id": 12683581,
+        "level": 51,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 9
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Lebris",
+        "slug": "glandwarf-lebris"
+      },
+      "rank": 7
+    },
+    {
+      "character": {
+        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/lucien-mounier?namespace=profile-forever-eu"
         },
         "name": "Lucien",
         "id": 12933884,
-        "level": 43,
+        "level": 44,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
@@ -892,7 +976,7 @@
         },
         "name": "Poilofiona",
         "id": 13023730,
-        "level": 38,
+        "level": 39,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -920,7 +1004,7 @@
         },
         "name": "Gustave",
         "id": 13400600,
-        "level": 44,
+        "level": 46,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -1368,7 +1452,7 @@
         },
         "name": "Lyséa",
         "id": 130721035,
-        "level": 51,
+        "level": 53,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1752,90 +1836,6 @@
         "slug": "michelfe-trogneux"
       },
       "rank": 3
-    },
-    {
-      "character": {
-        "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/quebec-mdi?namespace=profile-forever-eu"
-        },
-        "name": "Quebec",
-        "id": 3285448,
-        "level": 30,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 8
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 7
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Mdi",
-        "slug": "quebec-mdi"
-      },
-      "rank": 7
-    },
-    {
-      "character": {
-        "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/glandwarf-lebris?namespace=profile-forever-eu"
-        },
-        "name": "Glandwarf",
-        "id": 12683581,
-        "level": 51,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 9
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 7
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Lebris",
-        "slug": "glandwarf-lebris"
-      },
-      "rank": 7
-    },
-    {
-      "character": {
-        "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/mo%C3%AFra-thanos?namespace=profile-forever-eu"
-        },
-        "name": "Moïra",
-        "id": 2509619,
-        "level": 42,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 8
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/1?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 1
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Thanos",
-        "slug": "moïra-thanos"
-      },
-      "rank": 7
     }
   ]
 }

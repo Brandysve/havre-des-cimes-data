@@ -78,7 +78,7 @@
   },
   {
     "nom": "Smallx Orange",
-    "niveau": 54,
+    "niveau": 55,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
@@ -92,7 +92,7 @@
   },
   {
     "nom": "Lyséa Moonwhisper",
-    "niveau": 51,
+    "niveau": 53,
     "classe": "Mage",
     "race": "Humain",
     "rang": 5
@@ -113,35 +113,42 @@
   },
   {
     "nom": "Gustave Mounier",
-    "niveau": 44,
+    "niveau": 46,
     "classe": "Guerrier",
     "race": "Nain",
     "rang": 5
   },
   {
     "nom": "Uriel Lightofgod",
-    "niveau": 43,
+    "niveau": 44,
     "classe": "Paladin",
     "race": "Humain",
     "rang": 5
   },
   {
     "nom": "Grimnir Forgelumière",
-    "niveau": 43,
+    "niveau": 44,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 2
   },
   {
+    "nom": "Moïra Thanos",
+    "niveau": 44,
+    "classe": "Mage",
+    "race": "Humain",
+    "rang": 7
+  },
+  {
     "nom": "Déaril Ombreciel",
-    "niveau": 43,
+    "niveau": 44,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
     "nom": "Lucien Mounier",
-    "niveau": 43,
+    "niveau": 44,
     "classe": "Chasseur",
     "race": "Nain",
     "rang": 5
@@ -154,23 +161,16 @@
     "rang": 5
   },
   {
-    "nom": "Moïra Thanos",
-    "niveau": 42,
+    "nom": "Bree Anna",
+    "niveau": 41,
     "classe": "Mage",
-    "race": "Humain",
-    "rang": 7
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
   },
   {
     "nom": "Thran Quillou",
     "niveau": 41,
     "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Bree Anna",
-    "niveau": 40,
-    "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
@@ -190,7 +190,7 @@
   },
   {
     "nom": "Poilofiona Lhirsute",
-    "niveau": 38,
+    "niveau": 39,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
@@ -217,6 +217,13 @@
     "rang": 6
   },
   {
+    "nom": "Quebec Mdi",
+    "niveau": 32,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 7
+  },
+  {
     "nom": "Lunéthar Sombrenuit",
     "niveau": 32,
     "classe": "Druide",
@@ -229,13 +236,6 @@
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 1
-  },
-  {
-    "nom": "Quebec Mdi",
-    "niveau": 30,
-    "classe": "Mage",
-    "race": "Gnome",
-    "rang": 7
   },
   {
     "nom": "Copélia Bennington",
