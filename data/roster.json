@@ -80,7 +80,7 @@
         },
         "name": "Uriel",
         "id": 581984,
-        "level": 44,
+        "level": 45,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -220,7 +220,7 @@
         },
         "name": "Tighlia",
         "id": 985537,
-        "level": 12,
+        "level": 14,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -304,7 +304,7 @@
         },
         "name": "Smallx",
         "id": 1931076,
-        "level": 55,
+        "level": 56,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -500,7 +500,7 @@
         },
         "name": "Déaril",
         "id": 3025569,
-        "level": 44,
+        "level": 45,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -744,6 +744,34 @@
         "slug": "zeev-mizet"
       },
       "rank": 5
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/kryon-zakary?namespace=profile-forever-eu"
+        },
+        "name": "Kryon",
+        "id": 7766053,
+        "level": 13,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 2
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/3?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 3
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Zakary",
+        "slug": "kryon-zakary"
+      },
+      "rank": 6
     },
     {
       "character": {
@@ -1196,6 +1224,34 @@
     {
       "character": {
         "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/era-zakary?namespace=profile-forever-eu"
+        },
+        "name": "Era",
+        "id": 39525048,
+        "level": 10,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 11
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/95?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 95
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Zakary",
+        "slug": "era-zakary"
+      },
+      "rank": 6
+    },
+    {
+      "character": {
+        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/cleo-br%C3%BBlorage?namespace=profile-forever-eu"
         },
         "name": "Cleo",
@@ -1228,7 +1284,7 @@
         },
         "name": "Dofri",
         "id": 53363226,
-        "level": 19,
+        "level": 20,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/1?namespace=static-1.60.1_70399-forever-eu"
@@ -1416,6 +1472,34 @@
         "slug": "hyrkann-zakary"
       },
       "rank": 6
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/dorghan-hautecime?namespace=profile-forever-eu"
+        },
+        "name": "Dorghan",
+        "id": 108026169,
+        "level": 13,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 2
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/3?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 3
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Hautecime",
+        "slug": "dorghan-hautecime"
+      },
+      "rank": 3
     },
     {
       "character": {
@@ -1834,90 +1918,6 @@
         },
         "surname": "Trogneux",
         "slug": "michelfe-trogneux"
-      },
-      "rank": 3
-    },
-    {
-      "character": {
-        "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/kryon-zakary?namespace=profile-forever-eu"
-        },
-        "name": "Kryon",
-        "id": 7766053,
-        "level": 10,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 2
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/3?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 3
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Zakary",
-        "slug": "kryon-zakary"
-      },
-      "rank": 6
-    },
-    {
-      "character": {
-        "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/era-zakary?namespace=profile-forever-eu"
-        },
-        "name": "Era",
-        "id": 39525048,
-        "level": 10,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 11
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/95?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 95
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Zakary",
-        "slug": "era-zakary"
-      },
-      "rank": 6
-    },
-    {
-      "character": {
-        "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/dorghan-hautecime?namespace=profile-forever-eu"
-        },
-        "name": "Dorghan",
-        "id": 108026169,
-        "level": 10,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 2
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/3?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 3
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Hautecime",
-        "slug": "dorghan-hautecime"
       },
       "rank": 3
     }

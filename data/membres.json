@@ -70,16 +70,16 @@
     "rang": 5
   },
   {
-    "nom": "Bambam Bighelow",
+    "nom": "Smallx Orange",
     "niveau": 56,
-    "classe": "Paladin",
+    "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
   },
   {
-    "nom": "Smallx Orange",
-    "niveau": 55,
-    "classe": "Prêtre",
+    "nom": "Bambam Bighelow",
+    "niveau": 56,
+    "classe": "Paladin",
     "race": "Nain",
     "rang": 5
   },
@@ -120,9 +120,16 @@
   },
   {
     "nom": "Uriel Lightofgod",
-    "niveau": 44,
+    "niveau": 45,
     "classe": "Paladin",
     "race": "Humain",
+    "rang": 5
+  },
+  {
+    "nom": "Déaril Ombreciel",
+    "niveau": 45,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -138,13 +145,6 @@
     "classe": "Mage",
     "race": "Humain",
     "rang": 7
-  },
-  {
-    "nom": "Déaril Ombreciel",
-    "niveau": 44,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
   },
   {
     "nom": "Lucien Mounier",
@@ -281,7 +281,7 @@
   },
   {
     "nom": "Dofri Hautecime",
-    "niveau": 19,
+    "niveau": 20,
     "classe": "Guerrier",
     "race": "Nain",
     "rang": 1
@@ -322,11 +322,25 @@
     "rang": 7
   },
   {
+    "nom": "Tighlia Tournevent",
+    "niveau": 14,
+    "classe": "Voleur",
+    "race": "Humain",
+    "rang": 3
+  },
+  {
     "nom": "Balthimor Givrerune",
     "niveau": 13,
     "classe": "Mage",
     "race": "Gnome",
     "rang": 1
+  },
+  {
+    "nom": "Kryon Zakary",
+    "niveau": 13,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 6
   },
   {
     "nom": "Dana Boismoussu",
@@ -336,10 +350,10 @@
     "rang": 5
   },
   {
-    "nom": "Tighlia Tournevent",
-    "niveau": 12,
-    "classe": "Voleur",
-    "race": "Humain",
+    "nom": "Dorghan Hautecime",
+    "niveau": 13,
+    "classe": "Paladin",
+    "race": "Nain",
     "rang": 3
   },
   {
@@ -364,20 +378,6 @@
     "rang": 3
   },
   {
-    "nom": "Erius Hautvent",
-    "niveau": 10,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 6
-  },
-  {
-    "nom": "Kryon Zakary",
-    "niveau": 10,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 6
-  },
-  {
     "nom": "Era Zakary",
     "niveau": 10,
     "classe": "Druide",
@@ -385,11 +385,11 @@
     "rang": 6
   },
   {
-    "nom": "Dorghan Hautecime",
+    "nom": "Erius Hautvent",
     "niveau": 10,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 3
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
   },
   {
     "nom": "Cleo Brûlorage",
