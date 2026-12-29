@@ -248,7 +248,7 @@
         },
         "name": "Bree",
         "id": 1386104,
-        "level": 41,
+        "level": 42,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
@@ -1834,6 +1834,90 @@
         },
         "surname": "Trogneux",
         "slug": "michelfe-trogneux"
+      },
+      "rank": 3
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/kryon-zakary?namespace=profile-forever-eu"
+        },
+        "name": "Kryon",
+        "id": 7766053,
+        "level": 10,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 2
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/3?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 3
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Zakary",
+        "slug": "kryon-zakary"
+      },
+      "rank": 6
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/era-zakary?namespace=profile-forever-eu"
+        },
+        "name": "Era",
+        "id": 39525048,
+        "level": 10,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 11
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/95?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 95
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Zakary",
+        "slug": "era-zakary"
+      },
+      "rank": 6
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/dorghan-hautecime?namespace=profile-forever-eu"
+        },
+        "name": "Dorghan",
+        "id": 108026169,
+        "level": 10,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 2
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/3?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 3
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Hautecime",
+        "slug": "dorghan-hautecime"
       },
       "rank": 3
     }

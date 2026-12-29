@@ -154,16 +154,16 @@
     "rang": 5
   },
   {
-    "nom": "Morgane Sheireen",
+    "nom": "Bree Anna",
     "niveau": 42,
-    "classe": "Druide",
+    "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
-    "nom": "Bree Anna",
-    "niveau": 41,
-    "classe": "Mage",
+    "nom": "Morgane Sheireen",
+    "niveau": 42,
+    "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
@@ -369,6 +369,27 @@
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
+  },
+  {
+    "nom": "Kryon Zakary",
+    "niveau": 10,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 6
+  },
+  {
+    "nom": "Era Zakary",
+    "niveau": 10,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 6
+  },
+  {
+    "nom": "Dorghan Hautecime",
+    "niveau": 10,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 3
   },
   {
     "nom": "Cleo Brûlorage",
