@@ -63,17 +63,17 @@
     "rang": 5
   },
   {
+    "nom": "Bambam Bighelow",
+    "niveau": 58,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
     "nom": "Töld Askarian",
     "niveau": 58,
     "classe": "Druide",
     "race": "Elfe de la nuit",
-    "rang": 5
-  },
-  {
-    "nom": "Bambam Bighelow",
-    "niveau": 57,
-    "classe": "Paladin",
-    "race": "Nain",
     "rang": 5
   },
   {
@@ -112,6 +112,20 @@
     "rang": 5
   },
   {
+    "nom": "Gustave Mounier",
+    "niveau": 47,
+    "classe": "Guerrier",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
+    "nom": "Uriel Lightofgod",
+    "niveau": 46,
+    "classe": "Paladin",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
     "nom": "Déaril Ombreciel",
     "niveau": 46,
     "classe": "Druide",
@@ -119,17 +133,10 @@
     "rang": 5
   },
   {
-    "nom": "Gustave Mounier",
-    "niveau": 46,
-    "classe": "Guerrier",
-    "race": "Nain",
-    "rang": 5
-  },
-  {
-    "nom": "Uriel Lightofgod",
+    "nom": "Lucien Mounier",
     "niveau": 45,
-    "classe": "Paladin",
-    "race": "Humain",
+    "classe": "Chasseur",
+    "race": "Nain",
     "rang": 5
   },
   {
@@ -147,16 +154,16 @@
     "rang": 7
   },
   {
-    "nom": "Lucien Mounier",
-    "niveau": 44,
-    "classe": "Chasseur",
-    "race": "Nain",
-    "rang": 5
-  },
-  {
     "nom": "Bree Anna",
     "niveau": 42,
     "classe": "Mage",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
+    "nom": "Légende Vivante",
+    "niveau": 42,
+    "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
@@ -170,13 +177,6 @@
   {
     "nom": "Thran Quillou",
     "niveau": 41,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Légende Vivante",
-    "niveau": 40,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
@@ -197,14 +197,14 @@
   },
   {
     "nom": "Eloria Firefly",
-    "niveau": 35,
+    "niveau": 36,
     "classe": "Prêtre",
     "race": "Elfe de la nuit",
     "rang": 5
   },
   {
     "nom": "Rikku Pavupapri",
-    "niveau": 33,
+    "niveau": 35,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
@@ -232,7 +232,7 @@
   },
   {
     "nom": "Copélia Bennington",
-    "niveau": 28,
+    "niveau": 30,
     "classe": "Prêtre",
     "race": "Humain",
     "rang": 5
@@ -250,6 +250,13 @@
     "classe": "Voleur",
     "race": "Nain",
     "rang": 5
+  },
+  {
+    "nom": "Dorghan Hautecime",
+    "niveau": 23,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 3
   },
   {
     "nom": "Morgane Sombrâme",
@@ -294,15 +301,15 @@
     "rang": 7
   },
   {
-    "nom": "Dorghan Hautecime",
+    "nom": "Karl Remarks",
     "niveau": 17,
     "classe": "Paladin",
     "race": "Nain",
-    "rang": 3
+    "rang": 6
   },
   {
-    "nom": "Karl Remarks",
-    "niveau": 17,
+    "nom": "Kryon Zakary",
+    "niveau": 16,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 6
@@ -329,13 +336,6 @@
     "rang": 3
   },
   {
-    "nom": "Kryon Zakary",
-    "niveau": 14,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 6
-  },
-  {
     "nom": "Balthimor Givrerune",
     "niveau": 13,
     "classe": "Mage",
@@ -348,6 +348,13 @@
     "classe": "Guerrier",
     "race": "Humain",
     "rang": 5
+  },
+  {
+    "nom": "Aéril Ombrenuit",
+    "niveau": 13,
+    "classe": "Chasseur",
+    "race": "Elfe de la nuit",
+    "rang": 6
   },
   {
     "nom": "Ashaa Stormbringer",
