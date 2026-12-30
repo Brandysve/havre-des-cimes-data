@@ -70,16 +70,16 @@
     "rang": 5
   },
   {
-    "nom": "Smallx Orange",
-    "niveau": 56,
-    "classe": "Prêtre",
+    "nom": "Bambam Bighelow",
+    "niveau": 57,
+    "classe": "Paladin",
     "race": "Nain",
     "rang": 5
   },
   {
-    "nom": "Bambam Bighelow",
+    "nom": "Smallx Orange",
     "niveau": 56,
-    "classe": "Paladin",
+    "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
   },
@@ -112,6 +112,13 @@
     "rang": 5
   },
   {
+    "nom": "Déaril Ombreciel",
+    "niveau": 46,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Gustave Mounier",
     "niveau": 46,
     "classe": "Guerrier",
@@ -123,13 +130,6 @@
     "niveau": 45,
     "classe": "Paladin",
     "race": "Humain",
-    "rang": 5
-  },
-  {
-    "nom": "Déaril Ombreciel",
-    "niveau": 45,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -179,13 +179,6 @@
     "niveau": 40,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
-    "rang": 5
-  },
-  {
-    "nom": "Dadoo Raubairix",
-    "niveau": 40,
-    "classe": "Voleur",
-    "race": "Elfe de la nuit",
     "rang": 5
   },
   {
@@ -301,6 +294,13 @@
     "rang": 7
   },
   {
+    "nom": "Dorghan Hautecime",
+    "niveau": 17,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 3
+  },
+  {
     "nom": "Karl Remarks",
     "niveau": 17,
     "classe": "Paladin",
@@ -329,18 +329,18 @@
     "rang": 3
   },
   {
+    "nom": "Kryon Zakary",
+    "niveau": 14,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 6
+  },
+  {
     "nom": "Balthimor Givrerune",
     "niveau": 13,
     "classe": "Mage",
     "race": "Gnome",
     "rang": 1
-  },
-  {
-    "nom": "Kryon Zakary",
-    "niveau": 13,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 6
   },
   {
     "nom": "Dana Boismoussu",
@@ -350,25 +350,11 @@
     "rang": 5
   },
   {
-    "nom": "Dorghan Hautecime",
-    "niveau": 13,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 3
-  },
-  {
     "nom": "Ashaa Stormbringer",
     "niveau": 12,
     "classe": "Chaman",
     "race": "Nain",
     "rang": 7
-  },
-  {
-    "nom": "Dadoo Magestix",
-    "niveau": 12,
-    "classe": "Mage",
-    "race": "Gnome",
-    "rang": 6
   },
   {
     "nom": "Muldes Tournevent",
@@ -425,6 +411,13 @@
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 6
+  },
+  {
+    "nom": "Ursus Vitalis",
+    "niveau": 7,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 3
   },
   {
     "nom": "Igor Surinof",

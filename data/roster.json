@@ -500,7 +500,7 @@
         },
         "name": "Déaril",
         "id": 3025569,
-        "level": 45,
+        "level": 46,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -752,7 +752,7 @@
         },
         "name": "Kryon",
         "id": 7766053,
-        "level": 13,
+        "level": 14,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -808,7 +808,7 @@
         },
         "name": "Bambam",
         "id": 8904741,
-        "level": 56,
+        "level": 57,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -1336,34 +1336,6 @@
     {
       "character": {
         "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/dadoo-raubairix?namespace=profile-forever-eu"
-        },
-        "name": "Dadoo",
-        "id": 54052060,
-        "level": 40,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 4
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/4?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 4
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Raubairix",
-        "slug": "dadoo-raubairix"
-      },
-      "rank": 5
-    },
-    {
-      "character": {
-        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/erius-hautvent?namespace=profile-forever-eu"
         },
         "name": "Erius",
@@ -1480,7 +1452,7 @@
         },
         "name": "Dorghan",
         "id": 108026169,
-        "level": 13,
+        "level": 17,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -1812,34 +1784,6 @@
     {
       "character": {
         "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/dadoo-magestix?namespace=profile-forever-eu"
-        },
-        "name": "Dadoo",
-        "id": 196100424,
-        "level": 12,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 8
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 7
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Magestix",
-        "slug": "dadoo-magestix"
-      },
-      "rank": 6
-    },
-    {
-      "character": {
-        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/telma-askarian?namespace=profile-forever-eu"
         },
         "name": "Telma",
@@ -1918,6 +1862,34 @@
         },
         "surname": "Trogneux",
         "slug": "michelfe-trogneux"
+      },
+      "rank": 3
+    },
+    {
+      "character": {
+        "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/ursus-vitalis?namespace=profile-forever-eu"
+        },
+        "name": "Ursus",
+        "id": 197213857,
+        "level": 7,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 11
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/95?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 95
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Vitalis",
+        "slug": "ursus-vitalis"
       },
       "rank": 3
     }
