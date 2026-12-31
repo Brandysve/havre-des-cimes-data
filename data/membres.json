@@ -126,11 +126,25 @@
     "rang": 5
   },
   {
+    "nom": "Légende Vivante",
+    "niveau": 46,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Déaril Ombreciel",
     "niveau": 46,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
+  },
+  {
+    "nom": "Grimnir Forgelumière",
+    "niveau": 45,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 2
   },
   {
     "nom": "Lucien Mounier",
@@ -140,25 +154,11 @@
     "rang": 5
   },
   {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 44,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 2
-  },
-  {
     "nom": "Moïra Thanos",
     "niveau": 44,
     "classe": "Mage",
     "race": "Humain",
     "rang": 7
-  },
-  {
-    "nom": "Légende Vivante",
-    "niveau": 43,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 5
   },
   {
     "nom": "Bree Anna",
@@ -245,18 +245,18 @@
     "rang": 5
   },
   {
+    "nom": "Dorghan Hautecime",
+    "niveau": 24,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 3
+  },
+  {
     "nom": "Brokk Tanebière",
     "niveau": 23,
     "classe": "Voleur",
     "race": "Nain",
     "rang": 5
-  },
-  {
-    "nom": "Dorghan Hautecime",
-    "niveau": 23,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 3
   },
   {
     "nom": "Morgane Sombrâme",
@@ -301,15 +301,15 @@
     "rang": 7
   },
   {
-    "nom": "Karl Remarks",
+    "nom": "Kryon Zakary",
     "niveau": 17,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 6
   },
   {
-    "nom": "Kryon Zakary",
-    "niveau": 16,
+    "nom": "Karl Remarks",
+    "niveau": 17,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 6

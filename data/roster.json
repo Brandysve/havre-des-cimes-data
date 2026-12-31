@@ -332,7 +332,7 @@
         },
         "name": "Grimnir",
         "id": 2192982,
-        "level": 44,
+        "level": 45,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -416,7 +416,7 @@
         },
         "name": "Légende",
         "id": 2410082,
-        "level": 43,
+        "level": 46,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -752,7 +752,7 @@
         },
         "name": "Kryon",
         "id": 7766053,
-        "level": 16,
+        "level": 17,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -1452,7 +1452,7 @@
         },
         "name": "Dorghan",
         "id": 108026169,
-        "level": 23,
+        "level": 24,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
