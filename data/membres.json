@@ -106,7 +106,7 @@
   },
   {
     "nom": "Edric Boiserrant",
-    "niveau": 49,
+    "niveau": 50,
     "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
@@ -154,16 +154,16 @@
     "rang": 7
   },
   {
-    "nom": "Bree Anna",
-    "niveau": 42,
-    "classe": "Mage",
+    "nom": "Légende Vivante",
+    "niveau": 43,
+    "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
-    "nom": "Légende Vivante",
+    "nom": "Bree Anna",
     "niveau": 42,
-    "classe": "Druide",
+    "classe": "Mage",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },

@@ -276,7 +276,7 @@
         },
         "name": "Edric",
         "id": 1884612,
-        "level": 49,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
@@ -416,7 +416,7 @@
         },
         "name": "Légende",
         "id": 2410082,
-        "level": 42,
+        "level": 43,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
