@@ -78,7 +78,7 @@
   },
   {
     "nom": "Smallx Orange",
-    "niveau": 56,
+    "niveau": 57,
     "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
@@ -112,6 +112,13 @@
     "rang": 5
   },
   {
+    "nom": "Légende Vivante",
+    "niveau": 47,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
     "nom": "Gustave Mounier",
     "niveau": 47,
     "classe": "Guerrier",
@@ -123,13 +130,6 @@
     "niveau": 46,
     "classe": "Paladin",
     "race": "Humain",
-    "rang": 5
-  },
-  {
-    "nom": "Légende Vivante",
-    "niveau": 46,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 5
   },
   {
@@ -238,18 +238,18 @@
     "rang": 5
   },
   {
+    "nom": "Dorghan Hautecime",
+    "niveau": 26,
+    "classe": "Paladin",
+    "race": "Nain",
+    "rang": 3
+  },
+  {
     "nom": "Cléa Molèttes",
     "niveau": 26,
     "classe": "Mage",
     "race": "Gnome",
     "rang": 5
-  },
-  {
-    "nom": "Dorghan Hautecime",
-    "niveau": 24,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 3
   },
   {
     "nom": "Brokk Tanebière",
@@ -392,13 +392,6 @@
     "rang": 6
   },
   {
-    "nom": "Evelyne Defias",
-    "niveau": 8,
-    "classe": "Voleur",
-    "race": "Humain",
-    "rang": 3
-  },
-  {
     "nom": "Telma Askarian",
     "niveau": 8,
     "classe": "Mage",
@@ -441,13 +434,6 @@
     "rang": 3
   },
   {
-    "nom": "Nicolas Sarkomage",
-    "niveau": 2,
-    "classe": "Mage",
-    "race": "Gnome",
-    "rang": 6
-  },
-  {
     "nom": "Frère Doug",
     "niveau": 1,
     "classe": "Prêtre",
@@ -460,19 +446,5 @@
     "classe": "Paladin",
     "race": "Humain",
     "rang": 6
-  },
-  {
-    "nom": "Francis Padbal",
-    "niveau": 1,
-    "classe": "Chasseur",
-    "race": "Nain",
-    "rang": 3
-  },
-  {
-    "nom": "Michelfe Trogneux",
-    "niveau": 1,
-    "classe": "Druide",
-    "race": "Elfe de la nuit",
-    "rang": 3
   }
 ]
