@@ -80,7 +80,7 @@
         },
         "name": "Uriel",
         "id": 581984,
-        "level": 46,
+        "level": 47,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -332,7 +332,7 @@
         },
         "name": "Grimnir",
         "id": 2192982,
-        "level": 45,
+        "level": 46,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -416,7 +416,7 @@
         },
         "name": "Légende",
         "id": 2410082,
-        "level": 47,
+        "level": 50,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -892,7 +892,7 @@
         },
         "name": "Eloria",
         "id": 11513599,
-        "level": 36,
+        "level": 37,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/5?namespace=static-1.60.1_70399-forever-eu"
@@ -1312,7 +1312,7 @@
         },
         "name": "Rikku",
         "id": 53695415,
-        "level": 35,
+        "level": 36,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/4?namespace=static-1.60.1_70399-forever-eu"
@@ -1452,7 +1452,7 @@
         },
         "name": "Dorghan",
         "id": 108026169,
-        "level": 26,
+        "level": 28,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -1676,7 +1676,7 @@
         },
         "name": "Albert",
         "id": 194872686,
-        "level": 7,
+        "level": 9,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/9?namespace=static-1.60.1_70399-forever-eu"
@@ -1728,6 +1728,34 @@
     {
       "character": {
         "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/a%C3%A9ril-ombrenuit?namespace=profile-forever-eu"
+        },
+        "name": "Aéril",
+        "id": 196098406,
+        "level": 13,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 3
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/4?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 4
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Ombrenuit",
+        "slug": "aéril-ombrenuit"
+      },
+      "rank": 6
+    },
+    {
+      "character": {
+        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/telma-askarian?namespace=profile-forever-eu"
         },
         "name": "Telma",
@@ -1760,7 +1788,7 @@
         },
         "name": "Ursus",
         "id": 197213857,
-        "level": 7,
+        "level": 9,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1784,30 +1812,30 @@
     {
       "character": {
         "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/a%C3%A9ril-ombrenuit?namespace=profile-forever-eu"
+          "href": "https://eu.api.blizzard.com/profile/wow/character/sophie-fonssec?namespace=profile-forever-eu"
         },
-        "name": "Aéril",
-        "id": 196098406,
-        "level": 13,
+        "name": "Sophie",
+        "id": 471080,
+        "level": 6,
         "playable_class": {
           "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/3?namespace=static-1.60.1_70399-forever-eu"
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
           },
-          "id": 3
+          "id": 8
         },
         "playable_race": {
           "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/4?namespace=static-1.60.1_70399-forever-eu"
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
           },
-          "id": 4
+          "id": 7
         },
         "faction": {
           "type": "ALLIANCE"
         },
-        "surname": "Ombrenuit",
-        "slug": "aéril-ombrenuit"
+        "surname": "Fonssec",
+        "slug": "sophie-fonssec"
       },
-      "rank": 6
+      "rank": 3
     }
   ]
 }

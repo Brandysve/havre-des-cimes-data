@@ -113,9 +113,16 @@
   },
   {
     "nom": "Légende Vivante",
-    "niveau": 47,
+    "niveau": 50,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
+    "nom": "Uriel Lightofgod",
+    "niveau": 47,
+    "classe": "Paladin",
+    "race": "Humain",
     "rang": 5
   },
   {
@@ -126,11 +133,11 @@
     "rang": 5
   },
   {
-    "nom": "Uriel Lightofgod",
+    "nom": "Grimnir Forgelumière",
     "niveau": 46,
     "classe": "Paladin",
-    "race": "Humain",
-    "rang": 5
+    "race": "Nain",
+    "rang": 2
   },
   {
     "nom": "Déaril Ombreciel",
@@ -138,13 +145,6 @@
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
-  },
-  {
-    "nom": "Grimnir Forgelumière",
-    "niveau": 45,
-    "classe": "Paladin",
-    "race": "Nain",
-    "rang": 2
   },
   {
     "nom": "Lucien Mounier",
@@ -197,14 +197,14 @@
   },
   {
     "nom": "Eloria Firefly",
-    "niveau": 36,
+    "niveau": 37,
     "classe": "Prêtre",
     "race": "Elfe de la nuit",
     "rang": 5
   },
   {
     "nom": "Rikku Pavupapri",
-    "niveau": 35,
+    "niveau": 36,
     "classe": "Voleur",
     "race": "Éolide de l’Ordre suprême",
     "rang": 6
@@ -239,7 +239,7 @@
   },
   {
     "nom": "Dorghan Hautecime",
-    "niveau": 26,
+    "niveau": 28,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 3
@@ -392,6 +392,20 @@
     "rang": 6
   },
   {
+    "nom": "Albert Hellstein",
+    "niveau": 9,
+    "classe": "Démoniste",
+    "race": "Gnome",
+    "rang": 3
+  },
+  {
+    "nom": "Ursus Vitalis",
+    "niveau": 9,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 3
+  },
+  {
     "nom": "Telma Askarian",
     "niveau": 8,
     "classe": "Mage",
@@ -399,25 +413,11 @@
     "rang": 6
   },
   {
-    "nom": "Albert Hellstein",
-    "niveau": 7,
-    "classe": "Démoniste",
-    "race": "Gnome",
-    "rang": 3
-  },
-  {
     "nom": "Mandalor Griffétoile",
     "niveau": 7,
     "classe": "Druide",
     "race": "Elfe de la nuit",
     "rang": 6
-  },
-  {
-    "nom": "Ursus Vitalis",
-    "niveau": 7,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
-    "rang": 3
   },
   {
     "nom": "Igor Surinof",
@@ -430,6 +430,13 @@
     "nom": "Boris Cassebûche",
     "niveau": 6,
     "classe": "Guerrier",
+    "race": "Gnome",
+    "rang": 3
+  },
+  {
+    "nom": "Sophie Fonssec",
+    "niveau": 6,
+    "classe": "Mage",
     "race": "Gnome",
     "rang": 3
   },
