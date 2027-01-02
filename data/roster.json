@@ -20,6 +20,34 @@
     {
       "character": {
         "key": {
+          "href": "https://eu.api.blizzard.com/profile/wow/character/sophie-fonssec?namespace=profile-forever-eu"
+        },
+        "name": "Sophie",
+        "id": 471080,
+        "level": 6,
+        "playable_class": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 8
+        },
+        "playable_race": {
+          "key": {
+            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
+          },
+          "id": 7
+        },
+        "faction": {
+          "type": "ALLIANCE"
+        },
+        "surname": "Fonssec",
+        "slug": "sophie-fonssec"
+      },
+      "rank": 3
+    },
+    {
+      "character": {
+        "key": {
           "href": "https://eu.api.blizzard.com/profile/wow/character/muldes-tournevent?namespace=profile-forever-eu"
         },
         "name": "Muldes",
@@ -416,7 +444,7 @@
         },
         "name": "Légende",
         "id": 2410082,
-        "level": 52,
+        "level": 53,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/11?namespace=static-1.60.1_70399-forever-eu"
@@ -1452,7 +1480,7 @@
         },
         "name": "Dorghan",
         "id": 108026169,
-        "level": 28,
+        "level": 29,
         "playable_class": {
           "key": {
             "href": "https://eu.api.blizzard.com/data/wow/playable-class/2?namespace=static-1.60.1_70399-forever-eu"
@@ -1806,34 +1834,6 @@
         },
         "surname": "Vitalis",
         "slug": "ursus-vitalis"
-      },
-      "rank": 3
-    },
-    {
-      "character": {
-        "key": {
-          "href": "https://eu.api.blizzard.com/profile/wow/character/sophie-fonssec?namespace=profile-forever-eu"
-        },
-        "name": "Sophie",
-        "id": 471080,
-        "level": 6,
-        "playable_class": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-class/8?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 8
-        },
-        "playable_race": {
-          "key": {
-            "href": "https://eu.api.blizzard.com/data/wow/playable-race/7?namespace=static-1.60.1_70399-forever-eu"
-          },
-          "id": 7
-        },
-        "faction": {
-          "type": "ALLIANCE"
-        },
-        "surname": "Fonssec",
-        "slug": "sophie-fonssec"
       },
       "rank": 3
     },

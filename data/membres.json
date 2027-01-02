@@ -99,7 +99,7 @@
   },
   {
     "nom": "Légende Vivante",
-    "niveau": 52,
+    "niveau": 53,
     "classe": "Druide",
     "race": "Éolide de l’Ordre suprême",
     "rang": 5
@@ -239,7 +239,7 @@
   },
   {
     "nom": "Dorghan Hautecime",
-    "niveau": 28,
+    "niveau": 29,
     "classe": "Paladin",
     "race": "Nain",
     "rang": 3
@@ -427,6 +427,13 @@
     "rang": 6
   },
   {
+    "nom": "Sophie Fonssec",
+    "niveau": 6,
+    "classe": "Mage",
+    "race": "Gnome",
+    "rang": 3
+  },
+  {
     "nom": "Igor Surinof",
     "niveau": 6,
     "classe": "Voleur",
@@ -437,13 +444,6 @@
     "nom": "Boris Cassebûche",
     "niveau": 6,
     "classe": "Guerrier",
-    "race": "Gnome",
-    "rang": 3
-  },
-  {
-    "nom": "Sophie Fonssec",
-    "niveau": 6,
-    "classe": "Mage",
     "race": "Gnome",
     "rang": 3
   },
