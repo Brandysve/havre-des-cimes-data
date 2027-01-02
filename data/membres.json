@@ -64,8 +64,15 @@
   },
   {
     "nom": "Bambam Bighelow",
-    "niveau": 58,
+    "niveau": 59,
     "classe": "Paladin",
+    "race": "Nain",
+    "rang": 5
+  },
+  {
+    "nom": "Smallx Orange",
+    "niveau": 58,
+    "classe": "Prêtre",
     "race": "Nain",
     "rang": 5
   },
@@ -77,13 +84,6 @@
     "rang": 5
   },
   {
-    "nom": "Smallx Orange",
-    "niveau": 57,
-    "classe": "Prêtre",
-    "race": "Nain",
-    "rang": 5
-  },
-  {
     "nom": "Adawen Griseplume",
     "niveau": 54,
     "classe": "Druide",
@@ -92,8 +92,22 @@
   },
   {
     "nom": "Lyséa Moonwhisper",
-    "niveau": 53,
+    "niveau": 54,
     "classe": "Mage",
+    "race": "Humain",
+    "rang": 5
+  },
+  {
+    "nom": "Légende Vivante",
+    "niveau": 52,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 5
+  },
+  {
+    "nom": "Edric Boiserrant",
+    "niveau": 51,
+    "classe": "Chasseur",
     "race": "Humain",
     "rang": 5
   },
@@ -105,17 +119,10 @@
     "rang": 7
   },
   {
-    "nom": "Edric Boiserrant",
-    "niveau": 50,
-    "classe": "Chasseur",
-    "race": "Humain",
-    "rang": 5
-  },
-  {
-    "nom": "Légende Vivante",
-    "niveau": 50,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
+    "nom": "Gustave Mounier",
+    "niveau": 48,
+    "classe": "Guerrier",
+    "race": "Nain",
     "rang": 5
   },
   {
@@ -123,13 +130,6 @@
     "niveau": 47,
     "classe": "Paladin",
     "race": "Humain",
-    "rang": 5
-  },
-  {
-    "nom": "Gustave Mounier",
-    "niveau": 47,
-    "classe": "Guerrier",
-    "race": "Nain",
     "rang": 5
   },
   {
@@ -148,7 +148,7 @@
   },
   {
     "nom": "Lucien Mounier",
-    "niveau": 45,
+    "niveau": 46,
     "classe": "Chasseur",
     "race": "Nain",
     "rang": 5
@@ -190,7 +190,7 @@
   },
   {
     "nom": "Brynhilde Briseboulon",
-    "niveau": 38,
+    "niveau": 39,
     "classe": "Guerrier",
     "race": "Gnome",
     "rang": 5
@@ -385,6 +385,20 @@
     "rang": 6
   },
   {
+    "nom": "Ursus Vitalis",
+    "niveau": 10,
+    "classe": "Druide",
+    "race": "Éolide de l’Ordre suprême",
+    "rang": 3
+  },
+  {
+    "nom": "Jean Michelfe",
+    "niveau": 10,
+    "classe": "Chasseur",
+    "race": "Elfe de la nuit",
+    "rang": 3
+  },
+  {
     "nom": "Cleo Brûlorage",
     "niveau": 9,
     "classe": "Chaman",
@@ -396,13 +410,6 @@
     "niveau": 9,
     "classe": "Démoniste",
     "race": "Gnome",
-    "rang": 3
-  },
-  {
-    "nom": "Ursus Vitalis",
-    "niveau": 9,
-    "classe": "Druide",
-    "race": "Éolide de l’Ordre suprême",
     "rang": 3
   },
   {
